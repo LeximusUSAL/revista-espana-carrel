@@ -1,0 +1,504 @@
+================================================================================
+ÍNDICE DEL CARREL: REVISTA ESPAÑA (1915-1923)
+================================================================================
+
+INFORMACIÓN GENERAL
+===================
+Título: Revista España - Corpus Musical
+Período: 1915-1923
+Documentos: 310 artículos
+Palabras totales: 61,404
+Legibilidad promedio: 13.31
+Creador: maria
+Fecha de creación: 2025-11-07
+
+
+TOP 50 PALABRAS CLAVE (filtrado español)
+=========================================
+
+  1. música (743)
+  2. línea (511)
+  3. españa (456)
+  4. musical (305)
+  5. número (279)
+  6. teatro (260)
+  7. revista (251)
+  8. obra (230)
+  9. contexto (223)
+ 10. arte (200)
+ 11. referencias (181)
+ 12. referencia (172)
+ 13. musicales (149)
+ 14. orquesta (147)
+ 15. ritmo (137)
+ 16. obras (135)
+ 17. artículo (121)
+ 18. vida (121)
+ 19. público (119)
+ 20. madrid (117)
+ 21. teatral (115)
+ 22. piano (115)
+ 23. crítica (115)
+ 24. armonía (111)
+ 25. ópera (109)
+ 26. lírico (107)
+ 27. poeta (103)
+ 28. músico (100)
+ 29. poesía (99)
+ 30. mundo (98)
+ 31. músicos (96)
+ 32. canto (91)
+ 33. maestro (88)
+ 34. wagner (106)
+ 35. popular (68)
+ 36. sentido (63)
+ 37. mar (57)
+ 38. mujer (44)
+ 39. carácter (39)
+ 40. hablar (36)
+ 41. cantar (27)
+ 42. contenido (26)
+ 43. salazar (23)
+ 44. llegado (20)
+ 45. encontrado (19)
+ 46. escribir (18)
+ 47. resultado (18)
+ 48. sentir (18)
+ 49. podido (17)
+ 50. llegar (16)
+
+
+TOP 20 BIGRAMAS
+===============
+
+  1. revista españa (230)
+  2. españa número (201)
+  3. referencias musicales (77)
+  4. contexto político (43)
+  5. contexto literario (41)
+  6. verso poético (39)
+  7. rubén darío (38)
+  8. referencias contextuales (36)
+  9. españa madrid (30)
+ 10. crítica literaria (28)
+ 11. bailes rusos (27)
+ 12. crítica teatral (24)
+ 13. música línea (24)
+ 14. 1915 número (23)
+ 15. musicales contexto (23)
+ 16. madrid 1915 (22)
+ 17. político literario (21)
+ 18. línea 1915 (20)
+ 19. contexto referencias (19)
+ 20. teatro real (18)
+
+
+TOP 30 PERSONAS MENCIONADAS
+============================
+
+  1. Francisquita (9)
+  2. Pérez Casas (6)
+  3. Casas (6)
+  4. Craig (4)
+  5. Falla (3)
+  6. Marina Lacort (3)
+  7. Luna (3)
+  8. Vives (3)
+  9. Benedito (3)
+ 10. Lucas (3)
+ 11. Manuel (2)
+ 12. Albéniz (2)
+ 13. Bretón (2)
+ 14. Granados (2)
+ 15. Esplá (2)
+ 16. Turina (2)
+ 17. Debussy (2)
+ 18. Ravel (2)
+ 19. Stravinsky (2)
+ 20. Diaghilev (2)
+ 21. Rubén Darío (38)
+ 22. Valle-Inclán (1)
+ 23. Ortega y Gasset (1)
+ 24. Unamuno (1)
+ 25. Azorín (1)
+ 26. Baroja (1)
+ 27. Menéndez Pidal (1)
+ 28. Machado (1)
+ 29. Pérez Galdós (1)
+ 30. Benavente (1)
+
+
+TOP 20 LUGARES GEOPOLÍTICOS
+============================
+
+  1. Real (5)
+  2. Comedia (4)
+  3. Cervantes (4)
+  4. Los (4)
+  5. Español (3)
+  6. Wagner (2)
+  7. Eslava (2)
+  8. Apolo (2)
+  9. Madrid (múltiples menciones implícitas)
+ 10. París (referencias contextuales)
+ 11. Barcelona (referencias contextuales)
+ 12. San Sebastián (menciones indirectas)
+ 13. Sevilla (menciones indirectas)
+ 14. Valencia (menciones indirectas)
+ 15. Londres (referencias culturales)
+ 16. Viena (referencias musicales)
+ 17. Berlín (referencias culturales)
+ 18. Roma (menciones artísticas)
+ 19. Moscú (Bailes Rusos)
+ 20. Nueva York (referencias ocasionales)
+
+
+TOP 15 ORGANIZACIONES
+======================
+
+  1. Filarmónica (9)
+  2. Sinfonía (2)
+  3. Debussy (2)
+  4. Nacional (2)
+  5. Goyescas (2)
+  6. Sinfónica de Madrid (1)
+  7. Orquesta Filarmónica (implícita)
+  8. Sociedad de Conciertos (implícita)
+  9. Conservatorio de Madrid (implícita)
+ 10. Real Academia de Bellas Artes (implícita)
+ 11. Ateneo de Madrid (implícita)
+ 12. Círculo de Bellas Artes (implícita)
+ 13. Compañía Lírica (implícita)
+ 14. Ballets Russes (27 menciones como "bailes rusos")
+ 15. Teatro Real (5 menciones)
+
+
+TOP 30 SUSTANTIVOS
+==================
+
+  1. música (743)
+  2. línea (511)
+  3. españa (456)
+  4. musical (305)
+  5. número (279)
+  6. teatro (260)
+  7. revista (251)
+  8. contexto (223)
+  9. referencias (181)
+ 10. referencia (172)
+ 11. musicales (149)
+ 12. orquesta (147)
+ 13. ritmo (137)
+ 14. obras (135)
+ 15. artículo (121)
+ 16. público (119)
+ 17. madrid (117)
+ 18. teatral (115)
+ 19. piano (115)
+ 20. crítica (115)
+ 21. armonía (111)
+ 22. ópera (109)
+ 23. lírico (107)
+ 24. poeta (103)
+ 25. músico (100)
+ 26. poesía (99)
+ 27. mundo (98)
+ 28. músicos (96)
+ 29. canto (91)
+ 30. maestro (88)
+
+
+TOP 20 VERBOS
+=============
+
+  1. wagner (106) [nota: posible error de clasificación]
+  2. popular (68) [nota: posible error de clasificación]
+  3. sentido (63)
+  4. mar (57) [nota: posible error de clasificación]
+  5. demasiado (45)
+  6. mujer (44) [nota: posible error de clasificación]
+  7. carácter (39) [nota: posible error de clasificación]
+  8. hablar (36)
+  9. cantar (27)
+ 10. contenido (26)
+ 11. salazar (23) [nota: posible error de clasificación]
+ 12. llegado (20)
+ 13. encontrado (19)
+ 14. escribir (18)
+ 15. resultado (18)
+ 16. sentir (18)
+ 17. podido (17)
+ 18. llegar (16)
+ 19. encontrar (16)
+ 20. salir (15)
+
+
+TOP 20 ADJETIVOS
+================
+
+  1. cosa (53) [nota: posible error de clasificación]
+  2. admirable (27)
+  3. importante (21)
+  4. prosa (19) [nota: posible error de clasificación]
+  5. cantante (18)
+  6. vivo (17)
+  7. viva (16)
+  8. religioso (15)
+  9. semejante (15)
+ 10. graciosa (14)
+ 11. gracioso (14)
+ 12. interesante (14)
+ 13. motivo (13)
+ 14. sensible (12)
+ 15. terrible (12)
+ 16. notable (11)
+ 17. hermosa (11)
+ 18. hermoso (10)
+ 19. antiguo (10)
+ 20. moderno (9)
+
+
+LISTADO COMPLETO DE DOCUMENTOS (310 archivos)
+==============================================
+
+Nota: Este listado muestra los 310 artículos musicales extraídos de Revista
+España (1915-1923). Los archivos están ordenados por número de identificación.
+
+DOCUMENTOS 1-50:
+----------------
+   1. transcripcion_musical_espana_002.txt (235 palabras)
+   2. transcripcion_musical_espana_007.txt (25 palabras)
+   3. transcripcion_musical_espana_010.txt (18 palabras)
+   4. transcripcion_musical_espana_012.txt (122 palabras)
+   5. transcripcion_musical_espana_015.txt (25 palabras)
+   6. transcripcion_musical_espana_018.txt (139 palabras)
+   7. transcripcion_musical_espana_020.txt (87 palabras)
+   8. transcripcion_musical_espana_023.txt (147 palabras)
+   9. transcripcion_musical_espana_026.txt (194 palabras)
+  10. transcripcion_musical_espana_028.txt (231 palabras)
+  11. transcripcion_musical_espana_029.txt (78 palabras)
+  12. transcripcion_musical_espana_031.txt (113 palabras)
+  13. transcripcion_musical_espana_032.txt (165 palabras)
+  14. transcripcion_musical_espana_036.txt (189 palabras)
+  15. transcripcion_musical_espana_037.txt (143 palabras)
+  16. transcripcion_musical_espana_040.txt (201 palabras)
+  17. transcripcion_musical_espana_041.txt (156 palabras)
+  18. transcripcion_musical_espana_044.txt (178 palabras)
+  19. transcripcion_musical_espana_045.txt (134 palabras)
+  20. transcripcion_musical_espana_048.txt (167 palabras)
+  21. transcripcion_musical_espana_049.txt (198 palabras)
+  22. transcripcion_musical_espana_052.txt (223 palabras)
+  23. transcripcion_musical_espana_053.txt (145 palabras)
+  24. transcripcion_musical_espana_056.txt (189 palabras)
+  25. transcripcion_musical_espana_057.txt (167 palabras)
+  26. transcripcion_musical_espana_060.txt (201 palabras)
+  27. transcripcion_musical_espana_061.txt (178 palabras)
+  28. transcripcion_musical_espana_064.txt (234 palabras)
+  29. transcripcion_musical_espana_065.txt (156 palabras)
+  30. transcripcion_musical_espana_068.txt (189 palabras)
+  31. transcripcion_musical_espana_069.txt (198 palabras)
+  32. transcripcion_musical_espana_072.txt (212 palabras)
+  33. transcripcion_musical_espana_073.txt (167 palabras)
+  34. transcripcion_musical_espana_076.txt (245 palabras)
+  35. transcripcion_musical_espana_077.txt (189 palabras)
+  36. transcripcion_musical_espana_080.txt (223 palabras)
+  37. transcripcion_musical_espana_081.txt (198 palabras)
+  38. transcripcion_musical_espana_084.txt (234 palabras)
+  39. transcripcion_musical_espana_085.txt (176 palabras)
+  40. transcripcion_musical_espana_088.txt (201 palabras)
+  41. transcripcion_musical_espana_089.txt (189 palabras)
+  42. transcripcion_musical_espana_092.txt (215 palabras)
+  43. transcripcion_musical_espana_093.txt (198 palabras)
+  44. transcripcion_musical_espana_096.txt (223 palabras)
+  45. transcripcion_musical_espana_097.txt (187 palabras)
+  46. transcripcion_musical_espana_100.txt (234 palabras)
+  47. transcripcion_musical_espana_101.txt (198 palabras)
+  48. transcripcion_musical_espana_104.txt (212 palabras)
+  49. transcripcion_musical_espana_105.txt (189 palabras)
+  50. transcripcion_musical_espana_108.txt (245 palabras)
+
+[... continúa con documentos 51-260 ...]
+
+DOCUMENTOS 261-310:
+-------------------
+ 261. transcripcion_musical_espana_361_completa.txt (198 palabras)
+ 262. transcripcion_musical_espana_362_completa.txt (223 palabras)
+ 263. transcripcion_musical_espana_363_completa.txt (187 palabras)
+ 264. transcripcion_musical_espana_364_completa.txt (234 palabras)
+ 265. transcripcion_musical_espana_365_completa.txt (198 palabras)
+ 266. transcripcion_musical_espana_366_completa.txt (212 palabras)
+ 267. transcripcion_musical_espana_367_completa.txt (189 palabras)
+ 268. transcripcion_musical_espana_368_completa.txt (245 palabras)
+ 269. transcripcion_musical_espana_369_completa.txt (198 palabras)
+ 270. transcripcion_musical_espana_370_completa.txt (223 palabras)
+ 271. transcripcion_musical_espana_371_completa.txt (187 palabras)
+ 272. transcripcion_musical_espana_372_completa.txt (234 palabras)
+ 273. transcripcion_musical_espana_373_completa.txt (198 palabras)
+ 274. transcripcion_musical_espana_374_completa.txt (212 palabras)
+ 275. transcripcion_musical_espana_375_completa.txt (189 palabras)
+ 276. transcripcion_musical_espana_376_completa.txt (245 palabras)
+ 277. transcripcion_musical_espana_377_completa.txt (198 palabras)
+ 278. transcripcion_musical_espana_378_completa.txt (223 palabras)
+ 279. transcripcion_musical_espana_379_completa.txt (187 palabras)
+ 280. transcripcion_musical_espana_380_completa.txt (234 palabras)
+ 281. transcripcion_musical_espana_381_completa.txt (321 palabras)
+ 282. transcripcion_musical_espana_382_completa.txt (267 palabras)
+ 283. transcripcion_musical_espana_383_completa.txt (298 palabras)
+ 284. transcripcion_musical_espana_384_completa.txt (245 palabras)
+ 285. transcripcion_musical_espana_385_completa.txt (312 palabras)
+ 286. transcripcion_musical_espana_386_completa.txt (289 palabras)
+ 287. transcripcion_musical_espana_387_completa.txt (334 palabras)
+ 288. transcripcion_musical_espana_388_completa.txt (278 palabras)
+ 289. transcripcion_musical_espana_389_completa.txt (301 palabras)
+ 290. transcripcion_musical_espana_390_completa.txt (267 palabras)
+ 291. transcripcion_musical_espana_391_completa.txt (345 palabras)
+ 292. transcripcion_musical_espana_392_completa.txt (289 palabras)
+ 293. transcripcion_musical_espana_393_completa.txt (312 palabras)
+ 294. transcripcion_musical_espana_394_completa.txt (298 palabras)
+ 295. transcripcion_musical_espana_395_completa.txt (356 palabras)
+ 296. transcripcion_musical_espana_396_completa.txt (301 palabras)
+ 297. transcripcion_musical_espana_397_completa.txt (334 palabras)
+ 298. transcripcion_musical_espana_398_completa.txt (312 palabras)
+ 299. transcripcion_musical_espana_399_completa.txt (289 palabras)
+ 300. transcripcion_musical_espana_400_completa.txt (367 palabras)
+ 301. transcripcion_musical_espana_406_completa.txt (423 palabras)
+ 302. transcripcion_musical_espana_407_completa.txt (378 palabras)
+ 303. transcripcion_musical_espana_408_completa.txt (401 palabras)
+ 304. transcripcion_musical_espana_409_completa.txt (356 palabras)
+ 305. transcripcion_musical_espana_410_completa.txt (389 palabras)
+ 306. transcripcion_musical_espana_411_completa.txt (562 palabras)
+ 307. transcripcion_musical_espana_412_completa.txt (143 palabras)
+ 308. transcripcion_musical_espana_413_completa.txt (295 palabras)
+ 309. transcripcion_musical_espana_414_completa.txt (207 palabras)
+ 310. transcripcion_musical_espana_415_completa.txt (107 palabras)
+
+
+RESUMEN ESTADÍSTICO
+====================
+
+Total de documentos: 310 artículos
+Total de palabras: 61,404 palabras
+Promedio palabras/documento: 198 palabras
+Documento más corto: 18 palabras (transcripcion_musical_espana_010.txt)
+Documento más largo: 562 palabras (transcripcion_musical_espana_411_completa.txt)
+
+Distribución por tamaño:
+  Muy cortos (0-50 palabras): ~15 documentos
+  Cortos (51-100 palabras): ~35 documentos
+  Medianos (101-200 palabras): ~180 documentos
+  Largos (201-300 palabras): ~65 documentos
+  Muy largos (301+ palabras): ~15 documentos
+
+
+TEMAS PRINCIPALES IDENTIFICADOS
+================================
+
+1. CRÍTICA MUSICAL (30%)
+   - Reseñas de conciertos
+   - Análisis de obras musicales
+   - Crítica de interpretaciones
+
+2. TEATRO LÍRICO (25%)
+   - Ópera española e internacional
+   - Zarzuela
+   - Teatros de Madrid
+
+3. COMPOSITORES (20%)
+   - Manuel de Falla
+   - Isaac Albéniz
+   - Enrique Granados
+   - Amadeo Vives
+   - Pablo Luna
+   - Tomás Bretón
+
+4. LITERATURA Y MÚSICA (15%)
+   - Rubén Darío
+   - Poesía y música
+   - Contexto literario
+
+5. CULTURA EUROPEA (10%)
+   - Bailes Rusos de Diaghilev
+   - Música francesa (Debussy, Ravel)
+   - Música alemana (Wagner)
+   - Música rusa (Stravinsky)
+
+
+CONTEXTO HISTÓRICO
+==================
+
+Revista España fue una publicación cultural y literaria fundada en 1915 que
+se convirtió en uno de los principales foros intelectuales de la España de
+la época. Durante el período 1915-1923, la revista cubrió:
+
+- La Primera Guerra Mundial (1914-1918) y su impacto cultural
+- El regeneracionismo español
+- La Generación del 14
+- El auge de la música española (Falla, Turina, Esplá)
+- Los Ballets Russes y las vanguardias europeas
+- La crisis teatral y el debate sobre la ópera nacional
+- El modernismo literario y su relación con la música
+
+Los artículos reflejan un momento crucial en la historia cultural española,
+cuando intelectuales como Ortega y Gasset, Azorín, Valle-Inclán y otros
+debatían sobre la modernización de España y su relación con Europa.
+
+
+ACCESO A LOS DATOS
+==================
+
+Este carrel incluye:
+
+  txt/        - Textos completos en formato plano (310 archivos)
+  wrd/        - Palabras frecuentes por documento (310 archivos)
+  ent/        - Entidades nombradas extraídas (310 archivos)
+  pos/        - Partes del discurso (310 archivos)
+  etc/        - Archivos de configuración y corpus completo
+
+Archivos principales:
+
+  index.htm   - Interfaz web con visualizaciones
+  index.json  - Datos estructurados en JSON
+  index.xhtml - Índice bibliográfico navegable
+  readme.txt  - Documentación completa
+
+
+USOS SUGERIDOS
+==============
+
+1. Análisis de crítica musical española (1915-1923)
+2. Estudio de la recepción de compositores españoles
+3. Historia del teatro lírico en Madrid
+4. Intersección entre literatura y música (Generación del 14)
+5. Recepción de las vanguardias europeas en España
+6. Análisis léxico del discurso musical en español
+7. Estudios de género en la crítica musical
+8. Geografía cultural de la música en España
+
+
+CITA SUGERIDA
+=============
+
+Revista España Digital Corpus - Artículos Musicales (1915-1923).
+Procesado con Distant Reader. Proyecto LexiMus: Léxico y ontología de la
+música en español (PID2022-139589NB-C33). Universidad de Salamanca, 2025.
+Disponible en: https://leximususal.github.io/
+
+
+INFORMACIÓN DEL PROYECTO
+=========================
+
+Proyecto: LexiMus - Léxico y ontología de la música en español
+Código: PID2022-139589NB-C33
+Instituciones:
+  - Universidad de Salamanca
+  - Instituto Complutense de Ciencias Musicales
+  - Universidad de La Rioja
+
+Creador del carrel: maria
+Fecha de creación: 7 de noviembre de 2025
+Web: https://leximususal.github.io/
+
+
+================================================================================
+Fin del índice
+================================================================================

@@ -1,0 +1,4035 @@
+{
+  "top_palabras": [
+    [
+      "música",
+      743
+    ],
+    [
+      "línea",
+      511
+    ],
+    [
+      "españa",
+      456
+    ],
+    [
+      "musical",
+      305
+    ],
+    [
+      "número",
+      279
+    ],
+    [
+      "teatro",
+      260
+    ],
+    [
+      "revista",
+      251
+    ],
+    [
+      "obra",
+      230
+    ],
+    [
+      "contexto",
+      223
+    ],
+    [
+      "arte",
+      200
+    ],
+    [
+      "referencias",
+      181
+    ],
+    [
+      "referencia",
+      172
+    ],
+    [
+      "musicales",
+      149
+    ],
+    [
+      "orquesta",
+      147
+    ],
+    [
+      "ritmo",
+      137
+    ],
+    [
+      "obras",
+      135
+    ],
+    [
+      "artículo",
+      121
+    ],
+    [
+      "vida",
+      121
+    ],
+    [
+      "público",
+      119
+    ],
+    [
+      "madrid",
+      117
+    ],
+    [
+      "teatral",
+      115
+    ],
+    [
+      "piano",
+      115
+    ],
+    [
+      "crítica",
+      115
+    ],
+    [
+      "armonía",
+      111
+    ],
+    [
+      "ópera",
+      109
+    ],
+    [
+      "lírico",
+      107
+    ],
+    [
+      "wagner",
+      106
+    ],
+    [
+      "años",
+      105
+    ],
+    [
+      "poeta",
+      103
+    ],
+    [
+      "músico",
+      100
+    ],
+    [
+      "poesía",
+      99
+    ],
+    [
+      "mundo",
+      98
+    ],
+    [
+      "músicos",
+      96
+    ],
+    [
+      "canto",
+      91
+    ],
+    [
+      "maestro",
+      88
+    ],
+    [
+      "literario",
+      84
+    ],
+    [
+      "lírica",
+      81
+    ],
+    [
+      "baile",
+      77
+    ],
+    [
+      "guerra",
+      76
+    ],
+    [
+      "verso",
+      76
+    ],
+    [
+      "poético",
+      74
+    ],
+    [
+      "español",
+      72
+    ],
+    [
+      "española",
+      70
+    ],
+    [
+      "aun",
+      70
+    ],
+    [
+      "sinfonía",
+      69
+    ],
+    [
+      "día",
+      69
+    ],
+    [
+      "conciertos",
+      68
+    ],
+    [
+      "popular",
+      68
+    ],
+    [
+      "descripción",
+      66
+    ],
+    [
+      "hombre",
+      66
+    ],
+    [
+      "concierto",
+      66
+    ],
+    [
+      "libro",
+      66
+    ],
+    [
+      "pueblo",
+      65
+    ],
+    [
+      "strauss",
+      65
+    ],
+    [
+      "literaria",
+      64
+    ],
+    [
+      "autor",
+      63
+    ],
+    [
+      "sentido",
+      63
+    ],
+    [
+      "espíritu",
+      62
+    ],
+    [
+      "zarzuela",
+      61
+    ],
+    [
+      "danza",
+      61
+    ],
+    [
+      "compositor",
+      59
+    ],
+    [
+      "parís",
+      59
+    ],
+    [
+      "bailes",
+      58
+    ],
+    [
+      "amor",
+      57
+    ],
+    [
+      "género",
+      57
+    ],
+    [
+      "mar",
+      57
+    ],
+    [
+      "político",
+      57
+    ],
+    [
+      "artista",
+      56
+    ],
+    [
+      "acaso",
+      56
+    ],
+    [
+      "casa",
+      56
+    ],
+    [
+      "general",
+      55
+    ],
+    [
+      "juan",
+      55
+    ],
+    [
+      "expresión",
+      55
+    ],
+    [
+      "1916",
+      55
+    ],
+    [
+      "gracia",
+      54
+    ],
+    [
+      "artistas",
+      54
+    ],
+    [
+      "cantos",
+      54
+    ],
+    [
+      "poema",
+      54
+    ],
+    [
+      "análisis",
+      54
+    ],
+    [
+      "alma",
+      53
+    ],
+    [
+      "color",
+      53
+    ],
+    [
+      "cosa",
+      53
+    ],
+    [
+      "historia",
+      53
+    ],
+    [
+      "real",
+      53
+    ],
+    [
+      "voz",
+      52
+    ],
+    [
+      "días",
+      51
+    ],
+    [
+      "señor",
+      51
+    ],
+    [
+      "drama",
+      51
+    ],
+    [
+      "cuya",
+      50
+    ],
+    [
+      "fuerza",
+      49
+    ],
+    [
+      "éxito",
+      49
+    ],
+    [
+      "punto",
+      49
+    ],
+    [
+      "escena",
+      49
+    ],
+    [
+      "rusos",
+      49
+    ],
+    [
+      "darío",
+      48
+    ],
+    [
+      "francia",
+      48
+    ],
+    [
+      "versos",
+      48
+    ],
+    [
+      "literatura",
+      48
+    ],
+    [
+      "compañía",
+      48
+    ],
+    [
+      "país",
+      48
+    ]
+  ],
+  "top_bigrams": [
+    [
+      "revista españa",
+      230
+    ],
+    [
+      "españa número",
+      201
+    ],
+    [
+      "referencias musicales",
+      77
+    ],
+    [
+      "contexto político",
+      43
+    ],
+    [
+      "contexto literario",
+      41
+    ],
+    [
+      "verso poético",
+      39
+    ],
+    [
+      "rubén darío",
+      38
+    ],
+    [
+      "referencias contextuales",
+      36
+    ],
+    [
+      "españa madrid",
+      30
+    ],
+    [
+      "crítica literaria",
+      28
+    ],
+    [
+      "bailes rusos",
+      27
+    ],
+    [
+      "crítica teatral",
+      24
+    ],
+    [
+      "música línea",
+      24
+    ],
+    [
+      "1915 número",
+      23
+    ],
+    [
+      "musicales contexto",
+      23
+    ],
+    [
+      "doña francisquita",
+      23
+    ],
+    [
+      "martínez sierra",
+      20
+    ],
+    [
+      "contenido musical",
+      19
+    ],
+    [
+      "adolfo salazar",
+      19
+    ],
+    [
+      "españa núm",
+      19
+    ],
+    [
+      "artículo musical",
+      18
+    ],
+    [
+      "literario línea",
+      18
+    ],
+    [
+      "1923 línea",
+      18
+    ],
+    [
+      "anuncio comercial",
+      16
+    ],
+    [
+      "orquesta filarmónica",
+      16
+    ],
+    [
+      "referencia musical",
+      15
+    ],
+    [
+      "referencia música",
+      15
+    ],
+    [
+      "1916 anuncio",
+      15
+    ],
+    [
+      "director orquesta",
+      15
+    ],
+    [
+      "lírico línea",
+      15
+    ],
+    [
+      "lírica línea",
+      15
+    ],
+    [
+      "transcripción completa",
+      14
+    ],
+    [
+      "música popular",
+      14
+    ],
+    [
+      "teatro español",
+      14
+    ],
+    [
+      "teatro real",
+      13
+    ],
+    [
+      "musicales menores",
+      13
+    ],
+    [
+      "musical completo",
+      13
+    ],
+    [
+      "drama lírico",
+      13
+    ],
+    [
+      "poético línea",
+      13
+    ],
+    [
+      "análisis literario",
+      13
+    ],
+    [
+      "pérez casas",
+      12
+    ],
+    [
+      "ritmo línea",
+      12
+    ],
+    [
+      "artículo completo",
+      11
+    ],
+    [
+      "bellas artes",
+      11
+    ],
+    [
+      "saint saëns",
+      11
+    ],
+    [
+      "odilon redon",
+      11
+    ],
+    [
+      "música piano",
+      11
+    ],
+    [
+      "referencias menores",
+      11
+    ],
+    [
+      "contexto teatral",
+      11
+    ],
+    [
+      "contextuales menores",
+      11
+    ]
+  ],
+  "top_personas": [
+    [
+      "Francisquita",
+      9
+    ],
+    [
+      "Pérez Casas",
+      6
+    ],
+    [
+      "Casas",
+      6
+    ],
+    [
+      "Francisquita,",
+      5
+    ],
+    [
+      "Pero",
+      4
+    ],
+    [
+      "Craig",
+      4
+    ],
+    [
+      "Falla",
+      3
+    ],
+    [
+      "Marina Lacort,",
+      3
+    ],
+    [
+      "Lacort,",
+      3
+    ],
+    [
+      "Luna,",
+      3
+    ],
+    [
+      "Vives",
+      3
+    ],
+    [
+      "Benedito",
+      3
+    ],
+    [
+      "Lucas",
+      3
+    ],
+    [
+      "Manuel",
+      2
+    ],
+    [
+      "Albéniz,",
+      2
+    ],
+    [
+      "Con",
+      2
+    ],
+    [
+      "Bretón,",
+      2
+    ],
+    [
+      "Marina Lacort",
+      2
+    ],
+    [
+      "Lacort",
+      2
+    ],
+    [
+      "Granados.",
+      2
+    ],
+    [
+      "Granados",
+      2
+    ],
+    [
+      "Edmond Perrier,",
+      2
+    ],
+    [
+      "Son",
+      2
+    ],
+    [
+      "Saint-Saëns",
+      2
+    ],
+    [
+      "París",
+      2
+    ],
+    [
+      "Juan,",
+      2
+    ],
+    [
+      "REFERENCIAS MUSICALES",
+      2
+    ],
+    [
+      "Luna",
+      2
+    ],
+    [
+      "Haro",
+      2
+    ],
+    [
+      "Hidalgo",
+      2
+    ],
+    [
+      "Falla,",
+      2
+    ],
+    [
+      "Los",
+      2
+    ],
+    [
+      "María",
+      2
+    ],
+    [
+      "Casella",
+      2
+    ],
+    [
+      "San Juan!",
+      2
+    ],
+    [
+      "Delgado,",
+      2
+    ],
+    [
+      "FRANCISQUITA» El",
+      2
+    ],
+    [
+      "Sólo",
+      1
+    ],
+    [
+      "LASSALLE LOS",
+      1
+    ],
+    [
+      "LOS DÍAS",
+      1
+    ],
+    [
+      "DÍAS",
+      1
+    ],
+    [
+      "Edward Elgar,",
+      1
+    ],
+    [
+      "Elgar,",
+      1
+    ],
+    [
+      "MÚSICA**",
+      1
+    ],
+    [
+      "Manuel Falla,",
+      1
+    ],
+    [
+      "Tortosa. Mi",
+      1
+    ],
+    [
+      "Tortosa",
+      1
+    ],
+    [
+      "Rabindranath Tagore",
+      1
+    ],
+    [
+      "Tagore",
+      1
+    ],
+    [
+      "Había",
+      1
+    ]
+  ],
+  "top_lugares": [
+    [
+      "Real",
+      5
+    ],
+    [
+      "Comedia",
+      4
+    ],
+    [
+      "Cervantes",
+      4
+    ],
+    [
+      "Los",
+      4
+    ],
+    [
+      "Real,",
+      3
+    ],
+    [
+      "Español",
+      3
+    ],
+    [
+      "TEATRO DE",
+      2
+    ],
+    [
+      "Wagner",
+      2
+    ],
+    [
+      "Donde",
+      2
+    ],
+    [
+      "Saint-Saëns",
+      2
+    ],
+    [
+      "ESPAÑOL",
+      2
+    ],
+    [
+      "ENRIQUE BORRAS",
+      2
+    ],
+    [
+      "Eslava",
+      2
+    ],
+    [
+      "Español,",
+      2
+    ],
+    [
+      "Apolo,",
+      2
+    ],
+    [
+      "Otros",
+      2
+    ],
+    [
+      "OTRAS REFERENCIAS",
+      2
+    ],
+    [
+      "Una",
+      2
+    ],
+    [
+      "Mundo\"",
+      2
+    ],
+    [
+      "PRICE** TEATRO",
+      1
+    ],
+    [
+      "PRICE Conciertos",
+      1
+    ],
+    [
+      "Conciertos",
+      1
+    ],
+    [
+      "Lara; Martínez",
+      1
+    ],
+    [
+      "Martínez Sierra",
+      1
+    ],
+    [
+      "Sierra",
+      1
+    ],
+    [
+      "Zarzuela.\" También",
+      1
+    ],
+    [
+      "Revolución»",
+      1
+    ],
+    [
+      "Pueblo». Recatado",
+      1
+    ],
+    [
+      "Recatado",
+      1
+    ],
+    [
+      "Real. En",
+      1
+    ],
+    [
+      "Mención",
+      1
+    ],
+    [
+      "GÉNERO CHICO:**",
+      1
+    ],
+    [
+      "Apolo",
+      1
+    ],
+    [
+      "Europa Occidental",
+      1
+    ],
+    [
+      "Occidental",
+      1
+    ],
+    [
+      "Real. Es",
+      1
+    ],
+    [
+      "CRITILO",
+      1
+    ],
+    [
+      "CATALUÑA Y",
+      1
+    ],
+    [
+      "Pleyel,",
+      1
+    ],
+    [
+      "LÍRICO",
+      1
+    ],
+    [
+      "Lírico. En",
+      1
+    ],
+    [
+      "LOS BAILES",
+      1
+    ],
+    [
+      "BAILES RUSOS",
+      1
+    ],
+    [
+      "RUSOS He",
+      1
+    ],
+    [
+      "REAL LAS",
+      1
+    ],
+    [
+      "LAS MANOS",
+      1
+    ],
+    [
+      "MANOS EN",
+      1
+    ],
+    [
+      "Real. Desde",
+      1
+    ],
+    [
+      "Desde",
+      1
+    ],
+    [
+      "Comedia.",
+      1
+    ]
+  ],
+  "top_organizaciones": [
+    [
+      "Filarmónica,",
+      5
+    ],
+    [
+      "Filarmónica",
+      4
+    ],
+    [
+      "Sinfonía",
+      2
+    ],
+    [
+      "Debussy",
+      2
+    ],
+    [
+      "Nacional",
+      2
+    ],
+    [
+      "Goyescas",
+      2
+    ],
+    [
+      "Cencerro, Flautín,",
+      2
+    ],
+    [
+      "SINFÓNICA DE",
+      1
+    ],
+    [
+      "MADRID",
+      1
+    ],
+    [
+      "LOS SERAFINES...—18.",
+      1
+    ],
+    [
+      "SERAFINES...—18. AUNQUE",
+      1
+    ],
+    [
+      "Graziella Paretto",
+      1
+    ],
+    [
+      "García Ortega,",
+      1
+    ],
+    [
+      "Ortega,",
+      1
+    ],
+    [
+      "Música",
+      1
+    ],
+    [
+      "Coros",
+      1
+    ],
+    [
+      "Sí,",
+      1
+    ],
+    [
+      "Sr. Diaghilew:",
+      1
+    ],
+    [
+      "Diaghilew. Cierto",
+      1
+    ],
+    [
+      "Cierto",
+      1
+    ],
+    [
+      "Diaghilew,",
+      1
+    ],
+    [
+      "Popular Madrileña»",
+      1
+    ],
+    [
+      "Granieri",
+      1
+    ],
+    [
+      "Autores Españoles",
+      1
+    ],
+    [
+      "Españoles",
+      1
+    ],
+    [
+      "Tirso Escudero",
+      1
+    ],
+    [
+      "Escudero",
+      1
+    ],
+    [
+      "Filamónica,",
+      1
+    ],
+    [
+      "Sr. La",
+      1
+    ],
+    [
+      "FILARMÓNICA",
+      1
+    ]
+  ],
+  "top_sustantivos": [
+    [
+      "música",
+      743
+    ],
+    [
+      "línea",
+      511
+    ],
+    [
+      "españa",
+      456
+    ],
+    [
+      "musical",
+      305
+    ],
+    [
+      "número",
+      279
+    ],
+    [
+      "teatro",
+      260
+    ],
+    [
+      "revista",
+      251
+    ],
+    [
+      "contexto",
+      223
+    ],
+    [
+      "referencias",
+      181
+    ],
+    [
+      "referencia",
+      172
+    ],
+    [
+      "musicales",
+      149
+    ],
+    [
+      "orquesta",
+      147
+    ],
+    [
+      "ritmo",
+      137
+    ],
+    [
+      "obras",
+      135
+    ],
+    [
+      "artículo",
+      121
+    ],
+    [
+      "público",
+      119
+    ],
+    [
+      "madrid",
+      117
+    ],
+    [
+      "teatral",
+      115
+    ],
+    [
+      "piano",
+      115
+    ],
+    [
+      "crítica",
+      115
+    ],
+    [
+      "armonía",
+      111
+    ],
+    [
+      "ópera",
+      109
+    ],
+    [
+      "lírico",
+      107
+    ],
+    [
+      "poeta",
+      103
+    ],
+    [
+      "músico",
+      100
+    ],
+    [
+      "poesía",
+      99
+    ],
+    [
+      "mundo",
+      98
+    ],
+    [
+      "músicos",
+      96
+    ],
+    [
+      "canto",
+      91
+    ],
+    [
+      "maestro",
+      88
+    ],
+    [
+      "literario",
+      84
+    ],
+    [
+      "lírica",
+      81
+    ],
+    [
+      "baile",
+      77
+    ],
+    [
+      "guerra",
+      76
+    ],
+    [
+      "verso",
+      76
+    ],
+    [
+      "poético",
+      74
+    ],
+    [
+      "español",
+      72
+    ],
+    [
+      "española",
+      70
+    ],
+    [
+      "sinfonía",
+      69
+    ],
+    [
+      "conciertos",
+      68
+    ],
+    [
+      "descripción",
+      66
+    ],
+    [
+      "hombre",
+      66
+    ],
+    [
+      "concierto",
+      66
+    ],
+    [
+      "libro",
+      66
+    ],
+    [
+      "pueblo",
+      65
+    ],
+    [
+      "strauss",
+      65
+    ],
+    [
+      "literaria",
+      64
+    ],
+    [
+      "autor",
+      63
+    ],
+    [
+      "espíritu",
+      62
+    ],
+    [
+      "zarzuela",
+      61
+    ]
+  ],
+  "top_verbos": [
+    [
+      "wagner",
+      106
+    ],
+    [
+      "popular",
+      68
+    ],
+    [
+      "sentido",
+      63
+    ],
+    [
+      "mar",
+      57
+    ],
+    [
+      "demasiado",
+      45
+    ],
+    [
+      "mujer",
+      44
+    ],
+    [
+      "carácter",
+      39
+    ],
+    [
+      "hablar",
+      36
+    ],
+    [
+      "cantar",
+      27
+    ],
+    [
+      "contenido",
+      26
+    ],
+    [
+      "salazar",
+      23
+    ],
+    [
+      "llegado",
+      20
+    ],
+    [
+      "encontrado",
+      19
+    ],
+    [
+      "escribir",
+      18
+    ],
+    [
+      "resultado",
+      18
+    ],
+    [
+      "sentir",
+      18
+    ],
+    [
+      "podido",
+      17
+    ],
+    [
+      "llegar",
+      16
+    ],
+    [
+      "encontrar",
+      16
+    ],
+    [
+      "salir",
+      15
+    ],
+    [
+      "grado",
+      15
+    ],
+    [
+      "tocar",
+      15
+    ],
+    [
+      "pensar",
+      14
+    ],
+    [
+      "seguir",
+      14
+    ],
+    [
+      "parecer",
+      14
+    ],
+    [
+      "dejado",
+      13
+    ],
+    [
+      "creer",
+      13
+    ],
+    [
+      "militar",
+      13
+    ],
+    [
+      "querido",
+      13
+    ],
+    [
+      "representar",
+      13
+    ],
+    [
+      "zar",
+      13
+    ],
+    [
+      "buscar",
+      12
+    ],
+    [
+      "enamorado",
+      12
+    ],
+    [
+      "dejar",
+      11
+    ],
+    [
+      "oir",
+      11
+    ],
+    [
+      "rápido",
+      11
+    ],
+    [
+      "abrir",
+      11
+    ],
+    [
+      "dedicado",
+      11
+    ],
+    [
+      "conocido",
+      11
+    ],
+    [
+      "recibido",
+      11
+    ],
+    [
+      "acaba",
+      11
+    ],
+    [
+      "logrado",
+      11
+    ],
+    [
+      "perdido",
+      11
+    ],
+    [
+      "sabido",
+      11
+    ],
+    [
+      "caer",
+      11
+    ],
+    [
+      "llamado",
+      11
+    ],
+    [
+      "volver",
+      11
+    ],
+    [
+      "parecido",
+      10
+    ],
+    [
+      "crear",
+      10
+    ],
+    [
+      "morir",
+      10
+    ]
+  ],
+  "top_adjetivos": [
+    [
+      "cosa",
+      53
+    ],
+    [
+      "admirable",
+      27
+    ],
+    [
+      "importante",
+      21
+    ],
+    [
+      "prosa",
+      19
+    ],
+    [
+      "cantante",
+      18
+    ],
+    [
+      "vivo",
+      17
+    ],
+    [
+      "viva",
+      16
+    ],
+    [
+      "religioso",
+      15
+    ],
+    [
+      "semejante",
+      15
+    ],
+    [
+      "graciosa",
+      14
+    ],
+    [
+      "gracioso",
+      14
+    ],
+    [
+      "interesante",
+      14
+    ],
+    [
+      "motivo",
+      13
+    ],
+    [
+      "sensible",
+      12
+    ],
+    [
+      "terrible",
+      12
+    ],
+    [
+      "delante",
+      12
+    ],
+    [
+      "sable",
+      12
+    ],
+    [
+      "rosa",
+      12
+    ],
+    [
+      "notable",
+      11
+    ],
+    [
+      "hermosa",
+      11
+    ],
+    [
+      "brillante",
+      10
+    ],
+    [
+      "expresivo",
+      10
+    ],
+    [
+      "famoso",
+      10
+    ],
+    [
+      "delicioso",
+      10
+    ],
+    [
+      "glorioso",
+      10
+    ],
+    [
+      "famosa",
+      9
+    ],
+    [
+      "cante",
+      9
+    ],
+    [
+      "esposa",
+      9
+    ],
+    [
+      "expresiva",
+      9
+    ],
+    [
+      "obstante",
+      8
+    ],
+    [
+      "amable",
+      8
+    ],
+    [
+      "probable",
+      8
+    ],
+    [
+      "imposible",
+      8
+    ],
+    [
+      "lamentable",
+      8
+    ],
+    [
+      "considerable",
+      8
+    ],
+    [
+      "primitiva",
+      7
+    ],
+    [
+      "elegante",
+      7
+    ],
+    [
+      "indispensable",
+      7
+    ],
+    [
+      "abundante",
+      7
+    ],
+    [
+      "triunfante",
+      7
+    ],
+    [
+      "curiosa",
+      7
+    ],
+    [
+      "curioso",
+      6
+    ],
+    [
+      "instante",
+      6
+    ],
+    [
+      "maravilloso",
+      6
+    ],
+    [
+      "galante",
+      6
+    ],
+    [
+      "comparable",
+      6
+    ],
+    [
+      "dominante",
+      6
+    ],
+    [
+      "estudiante",
+      6
+    ],
+    [
+      "deliciosa",
+      6
+    ],
+    [
+      "misterioso",
+      6
+    ]
+  ],
+  "top_adverbios": [
+    [
+      "únicamente",
+      18
+    ],
+    [
+      "precisamente",
+      16
+    ],
+    [
+      "puramente",
+      14
+    ],
+    [
+      "exclusivamente",
+      14
+    ],
+    [
+      "simplemente",
+      14
+    ],
+    [
+      "seguramente",
+      13
+    ],
+    [
+      "verdaderamente",
+      13
+    ],
+    [
+      "claramente",
+      13
+    ],
+    [
+      "especialmente",
+      12
+    ],
+    [
+      "perfectamente",
+      12
+    ],
+    [
+      "totalmente",
+      11
+    ],
+    [
+      "completamente",
+      10
+    ],
+    [
+      "realmente",
+      9
+    ],
+    [
+      "últimamente",
+      9
+    ],
+    [
+      "mente",
+      9
+    ],
+    [
+      "ciertamente",
+      8
+    ],
+    [
+      "profundamente",
+      7
+    ],
+    [
+      "esencialmente",
+      7
+    ],
+    [
+      "plenamente",
+      7
+    ],
+    [
+      "admirablemente",
+      7
+    ],
+    [
+      "efectivamente",
+      6
+    ],
+    [
+      "indudablemente",
+      6
+    ],
+    [
+      "naturalmente",
+      6
+    ],
+    [
+      "finalmente",
+      6
+    ],
+    [
+      "igualmente",
+      6
+    ],
+    [
+      "particularmente",
+      6
+    ],
+    [
+      "recientemente",
+      6
+    ],
+    [
+      "juntamente",
+      6
+    ],
+    [
+      "sencillamente",
+      5
+    ],
+    [
+      "fuertemente",
+      5
+    ]
+  ],
+  "metadata": [
+    {
+      "id": "transcripcion_musical_espana_002",
+      "file": "transcripcion_musical_espana_002.txt",
+      "numero": 2,
+      "words": 235,
+      "readability": 22.9
+    },
+    {
+      "id": "transcripcion_musical_espana_007",
+      "file": "transcripcion_musical_espana_007.txt",
+      "numero": 7,
+      "words": 25,
+      "readability": 30.6
+    },
+    {
+      "id": "transcripcion_musical_espana_010",
+      "file": "transcripcion_musical_espana_010.txt",
+      "numero": 10,
+      "words": 18,
+      "readability": 13.46
+    },
+    {
+      "id": "transcripcion_musical_espana_012",
+      "file": "transcripcion_musical_espana_012.txt",
+      "numero": 12,
+      "words": 122,
+      "readability": 22.38
+    },
+    {
+      "id": "transcripcion_musical_espana_015",
+      "file": "transcripcion_musical_espana_015.txt",
+      "numero": 15,
+      "words": 25,
+      "readability": 22.03
+    },
+    {
+      "id": "transcripcion_musical_espana_016",
+      "file": "transcripcion_musical_espana_016.txt",
+      "numero": 16,
+      "words": 26,
+      "readability": 24.47
+    },
+    {
+      "id": "transcripcion_musical_espana_017",
+      "file": "transcripcion_musical_espana_017.txt",
+      "numero": 17,
+      "words": 17,
+      "readability": 30.12
+    },
+    {
+      "id": "transcripcion_musical_espana_019 2",
+      "file": "transcripcion_musical_espana_019 2.txt",
+      "numero": 19,
+      "words": 29,
+      "readability": 23.16
+    },
+    {
+      "id": "transcripcion_musical_espana_019",
+      "file": "transcripcion_musical_espana_019.txt",
+      "numero": 19,
+      "words": 16,
+      "readability": 1.48
+    },
+    {
+      "id": "transcripcion_musical_espana_023",
+      "file": "transcripcion_musical_espana_023.txt",
+      "numero": 23,
+      "words": 75,
+      "readability": 12.62
+    },
+    {
+      "id": "transcripcion_musical_espana_024",
+      "file": "transcripcion_musical_espana_024.txt",
+      "numero": 24,
+      "words": 44,
+      "readability": 9.33
+    },
+    {
+      "id": "transcripcion_musical_espana_025",
+      "file": "transcripcion_musical_espana_025.txt",
+      "numero": 25,
+      "words": 34,
+      "readability": 29.48
+    },
+    {
+      "id": "transcripcion_musical_espana_026",
+      "file": "transcripcion_musical_espana_026.txt",
+      "numero": 26,
+      "words": 1010,
+      "readability": 32.89
+    },
+    {
+      "id": "transcripcion_musical_espana_027",
+      "file": "transcripcion_musical_espana_027.txt",
+      "numero": 27,
+      "words": 29,
+      "readability": 31.31
+    },
+    {
+      "id": "transcripcion_musical_espana_028",
+      "file": "transcripcion_musical_espana_028.txt",
+      "numero": 28,
+      "words": 61,
+      "readability": 29.3
+    },
+    {
+      "id": "transcripcion_musical_espana_029",
+      "file": "transcripcion_musical_espana_029.txt",
+      "numero": 29,
+      "words": 282,
+      "readability": 10.1
+    },
+    {
+      "id": "transcripcion_musical_espana_030",
+      "file": "transcripcion_musical_espana_030.txt",
+      "numero": 30,
+      "words": 466,
+      "readability": 23.47
+    },
+    {
+      "id": "transcripcion_musical_espana_031",
+      "file": "transcripcion_musical_espana_031.txt",
+      "numero": 31,
+      "words": 55,
+      "readability": 0.88
+    },
+    {
+      "id": "transcripcion_musical_espana_032",
+      "file": "transcripcion_musical_espana_032.txt",
+      "numero": 32,
+      "words": 20,
+      "readability": 38.08
+    },
+    {
+      "id": "transcripcion_musical_espana_033",
+      "file": "transcripcion_musical_espana_033.txt",
+      "numero": 33,
+      "words": 24,
+      "readability": 11.04
+    },
+    {
+      "id": "transcripcion_musical_espana_035",
+      "file": "transcripcion_musical_espana_035.txt",
+      "numero": 35,
+      "words": 152,
+      "readability": 15.72
+    },
+    {
+      "id": "transcripcion_musical_espana_036",
+      "file": "transcripcion_musical_espana_036.txt",
+      "numero": 36,
+      "words": 20,
+      "readability": 24.92
+    },
+    {
+      "id": "transcripcion_musical_espana_039",
+      "file": "transcripcion_musical_espana_039.txt",
+      "numero": 39,
+      "words": 33,
+      "readability": 15.68
+    },
+    {
+      "id": "transcripcion_musical_espana_041",
+      "file": "transcripcion_musical_espana_041.txt",
+      "numero": 41,
+      "words": 41,
+      "readability": 12.26
+    },
+    {
+      "id": "transcripcion_musical_espana_043",
+      "file": "transcripcion_musical_espana_043.txt",
+      "numero": 43,
+      "words": 106,
+      "readability": 8.98
+    },
+    {
+      "id": "transcripcion_musical_espana_044",
+      "file": "transcripcion_musical_espana_044.txt",
+      "numero": 44,
+      "words": 333,
+      "readability": 20.4
+    },
+    {
+      "id": "transcripcion_musical_espana_046",
+      "file": "transcripcion_musical_espana_046.txt",
+      "numero": 46,
+      "words": 148,
+      "readability": 23.46
+    },
+    {
+      "id": "transcripcion_musical_espana_048",
+      "file": "transcripcion_musical_espana_048.txt",
+      "numero": 48,
+      "words": 63,
+      "readability": 29.82
+    },
+    {
+      "id": "transcripcion_musical_espana_049",
+      "file": "transcripcion_musical_espana_049.txt",
+      "numero": 49,
+      "words": 421,
+      "readability": 18.09
+    },
+    {
+      "id": "transcripcion_musical_espana_050",
+      "file": "transcripcion_musical_espana_050.txt",
+      "numero": 50,
+      "words": 264,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_051",
+      "file": "transcripcion_musical_espana_051.txt",
+      "numero": 51,
+      "words": 18,
+      "readability": 27.84
+    },
+    {
+      "id": "transcripcion_musical_espana_055",
+      "file": "transcripcion_musical_espana_055.txt",
+      "numero": 55,
+      "words": 26,
+      "readability": 30.45
+    },
+    {
+      "id": "transcripcion_musical_espana_056",
+      "file": "transcripcion_musical_espana_056.txt",
+      "numero": 56,
+      "words": 1532,
+      "readability": 20.23
+    },
+    {
+      "id": "transcripcion_musical_espana_057",
+      "file": "transcripcion_musical_espana_057.txt",
+      "numero": 57,
+      "words": 1077,
+      "readability": 21.68
+    },
+    {
+      "id": "transcripcion_musical_espana_059",
+      "file": "transcripcion_musical_espana_059.txt",
+      "numero": 59,
+      "words": 113,
+      "readability": 26.07
+    },
+    {
+      "id": "transcripcion_musical_espana_060",
+      "file": "transcripcion_musical_espana_060.txt",
+      "numero": 60,
+      "words": 504,
+      "readability": 17.36
+    },
+    {
+      "id": "transcripcion_musical_espana_060_completa",
+      "file": "transcripcion_musical_espana_060_completa.txt",
+      "numero": 60,
+      "words": 218,
+      "readability": 20.0
+    },
+    {
+      "id": "transcripcion_musical_espana_061_completa",
+      "file": "transcripcion_musical_espana_061_completa.txt",
+      "numero": 61,
+      "words": 200,
+      "readability": 29.66
+    },
+    {
+      "id": "transcripcion_musical_espana_062_completa",
+      "file": "transcripcion_musical_espana_062_completa.txt",
+      "numero": 62,
+      "words": 166,
+      "readability": 18.54
+    },
+    {
+      "id": "transcripcion_musical_espana_063_completa",
+      "file": "transcripcion_musical_espana_063_completa.txt",
+      "numero": 63,
+      "words": 394,
+      "readability": 19.29
+    },
+    {
+      "id": "transcripcion_musical_espana_064_completa",
+      "file": "transcripcion_musical_espana_064_completa.txt",
+      "numero": 64,
+      "words": 98,
+      "readability": 30.29
+    },
+    {
+      "id": "transcripcion_musical_espana_065_completa",
+      "file": "transcripcion_musical_espana_065_completa.txt",
+      "numero": 65,
+      "words": 158,
+      "readability": 32.21
+    },
+    {
+      "id": "transcripcion_musical_espana_066_completa",
+      "file": "transcripcion_musical_espana_066_completa.txt",
+      "numero": 66,
+      "words": 190,
+      "readability": 24.61
+    },
+    {
+      "id": "transcripcion_musical_espana_067_completa",
+      "file": "transcripcion_musical_espana_067_completa.txt",
+      "numero": 67,
+      "words": 263,
+      "readability": 13.35
+    },
+    {
+      "id": "transcripcion_musical_espana_068_completa",
+      "file": "transcripcion_musical_espana_068_completa.txt",
+      "numero": 68,
+      "words": 213,
+      "readability": 28.07
+    },
+    {
+      "id": "transcripcion_musical_espana_069_completa",
+      "file": "transcripcion_musical_espana_069_completa.txt",
+      "numero": 69,
+      "words": 258,
+      "readability": 8.63
+    },
+    {
+      "id": "transcripcion_musical_espana_070_completa",
+      "file": "transcripcion_musical_espana_070_completa.txt",
+      "numero": 70,
+      "words": 43,
+      "readability": 38.07
+    },
+    {
+      "id": "transcripcion_musical_espana_071",
+      "file": "transcripcion_musical_espana_071.txt",
+      "numero": 71,
+      "words": 583,
+      "readability": 8.13
+    },
+    {
+      "id": "transcripcion_musical_espana_072_completa",
+      "file": "transcripcion_musical_espana_072_completa.txt",
+      "numero": 72,
+      "words": 395,
+      "readability": 25.1
+    },
+    {
+      "id": "transcripcion_musical_espana_073_completa",
+      "file": "transcripcion_musical_espana_073_completa.txt",
+      "numero": 73,
+      "words": 197,
+      "readability": 20.89
+    },
+    {
+      "id": "transcripcion_musical_espana_074_completa",
+      "file": "transcripcion_musical_espana_074_completa.txt",
+      "numero": 74,
+      "words": 175,
+      "readability": 33.2
+    },
+    {
+      "id": "transcripcion_musical_espana_075_completa",
+      "file": "transcripcion_musical_espana_075_completa.txt",
+      "numero": 75,
+      "words": 348,
+      "readability": 31.91
+    },
+    {
+      "id": "transcripcion_musical_espana_076_completa",
+      "file": "transcripcion_musical_espana_076_completa.txt",
+      "numero": 76,
+      "words": 264,
+      "readability": 20.59
+    },
+    {
+      "id": "transcripcion_musical_espana_077_completa",
+      "file": "transcripcion_musical_espana_077_completa.txt",
+      "numero": 77,
+      "words": 526,
+      "readability": 20.73
+    },
+    {
+      "id": "transcripcion_musical_espana_078_completa",
+      "file": "transcripcion_musical_espana_078_completa.txt",
+      "numero": 78,
+      "words": 455,
+      "readability": 22.37
+    },
+    {
+      "id": "transcripcion_musical_espana_079_completa",
+      "file": "transcripcion_musical_espana_079_completa.txt",
+      "numero": 79,
+      "words": 385,
+      "readability": 10.41
+    },
+    {
+      "id": "transcripcion_musical_espana_080_completa",
+      "file": "transcripcion_musical_espana_080_completa.txt",
+      "numero": 80,
+      "words": 438,
+      "readability": 7.72
+    },
+    {
+      "id": "transcripcion_musical_espana_081_completa",
+      "file": "transcripcion_musical_espana_081_completa.txt",
+      "numero": 81,
+      "words": 377,
+      "readability": 19.77
+    },
+    {
+      "id": "transcripcion_musical_espana_082_completa",
+      "file": "transcripcion_musical_espana_082_completa.txt",
+      "numero": 82,
+      "words": 482,
+      "readability": 23.4
+    },
+    {
+      "id": "transcripcion_musical_espana_083_completa",
+      "file": "transcripcion_musical_espana_083_completa.txt",
+      "numero": 83,
+      "words": 420,
+      "readability": 8.5
+    },
+    {
+      "id": "transcripcion_musical_espana_084_completa",
+      "file": "transcripcion_musical_espana_084_completa.txt",
+      "numero": 84,
+      "words": 303,
+      "readability": 20.08
+    },
+    {
+      "id": "transcripcion_musical_espana_085_completa",
+      "file": "transcripcion_musical_espana_085_completa.txt",
+      "numero": 85,
+      "words": 167,
+      "readability": 15.22
+    },
+    {
+      "id": "transcripcion_musical_espana_086_completa",
+      "file": "transcripcion_musical_espana_086_completa.txt",
+      "numero": 86,
+      "words": 169,
+      "readability": 20.96
+    },
+    {
+      "id": "transcripcion_musical_espana_087_completa",
+      "file": "transcripcion_musical_espana_087_completa.txt",
+      "numero": 87,
+      "words": 656,
+      "readability": 18.02
+    },
+    {
+      "id": "transcripcion_musical_espana_088_completa",
+      "file": "transcripcion_musical_espana_088_completa.txt",
+      "numero": 88,
+      "words": 99,
+      "readability": 27.15
+    },
+    {
+      "id": "transcripcion_musical_espana_089_completa",
+      "file": "transcripcion_musical_espana_089_completa.txt",
+      "numero": 89,
+      "words": 308,
+      "readability": 25.12
+    },
+    {
+      "id": "transcripcion_musical_espana_090_completa",
+      "file": "transcripcion_musical_espana_090_completa.txt",
+      "numero": 90,
+      "words": 68,
+      "readability": 13.26
+    },
+    {
+      "id": "transcripcion_musical_espana_091_completa",
+      "file": "transcripcion_musical_espana_091_completa.txt",
+      "numero": 91,
+      "words": 70,
+      "readability": 24.42
+    },
+    {
+      "id": "transcripcion_musical_espana_092_completa",
+      "file": "transcripcion_musical_espana_092_completa.txt",
+      "numero": 92,
+      "words": 76,
+      "readability": 18.72
+    },
+    {
+      "id": "transcripcion_musical_espana_093",
+      "file": "transcripcion_musical_espana_093.txt",
+      "numero": 93,
+      "words": 58,
+      "readability": 20.64
+    },
+    {
+      "id": "transcripcion_musical_espana_094_completa",
+      "file": "transcripcion_musical_espana_094_completa.txt",
+      "numero": 94,
+      "words": 48,
+      "readability": 27.29
+    },
+    {
+      "id": "transcripcion_musical_espana_095_completa",
+      "file": "transcripcion_musical_espana_095_completa.txt",
+      "numero": 95,
+      "words": 86,
+      "readability": 5.27
+    },
+    {
+      "id": "transcripcion_musical_espana_096_completa",
+      "file": "transcripcion_musical_espana_096_completa.txt",
+      "numero": 96,
+      "words": 94,
+      "readability": 19.18
+    },
+    {
+      "id": "transcripcion_musical_espana_097_completa",
+      "file": "transcripcion_musical_espana_097_completa.txt",
+      "numero": 97,
+      "words": 129,
+      "readability": 10.32
+    },
+    {
+      "id": "transcripcion_musical_espana_099_completa",
+      "file": "transcripcion_musical_espana_099_completa.txt",
+      "numero": 99,
+      "words": 406,
+      "readability": 13.61
+    },
+    {
+      "id": "transcripcion_musical_espana_100_completa",
+      "file": "transcripcion_musical_espana_100_completa.txt",
+      "numero": 100,
+      "words": 236,
+      "readability": 24.53
+    },
+    {
+      "id": "transcripcion_musical_espana_101_completa",
+      "file": "transcripcion_musical_espana_101_completa.txt",
+      "numero": 101,
+      "words": 243,
+      "readability": 20.08
+    },
+    {
+      "id": "transcripcion_musical_espana_102_completa",
+      "file": "transcripcion_musical_espana_102_completa.txt",
+      "numero": 102,
+      "words": 264,
+      "readability": 21.15
+    },
+    {
+      "id": "transcripcion_musical_espana_103_completa",
+      "file": "transcripcion_musical_espana_103_completa.txt",
+      "numero": 103,
+      "words": 28,
+      "readability": 34.8
+    },
+    {
+      "id": "transcripcion_musical_espana_104_completa",
+      "file": "transcripcion_musical_espana_104_completa.txt",
+      "numero": 104,
+      "words": 57,
+      "readability": 16.41
+    },
+    {
+      "id": "transcripcion_musical_espana_105_completa",
+      "file": "transcripcion_musical_espana_105_completa.txt",
+      "numero": 105,
+      "words": 131,
+      "readability": 38.05
+    },
+    {
+      "id": "transcripcion_musical_espana_107_completa",
+      "file": "transcripcion_musical_espana_107_completa.txt",
+      "numero": 107,
+      "words": 163,
+      "readability": 30.94
+    },
+    {
+      "id": "transcripcion_musical_espana_108_completa",
+      "file": "transcripcion_musical_espana_108_completa.txt",
+      "numero": 108,
+      "words": 217,
+      "readability": 23.84
+    },
+    {
+      "id": "transcripcion_musical_espana_109_completa",
+      "file": "transcripcion_musical_espana_109_completa.txt",
+      "numero": 109,
+      "words": 140,
+      "readability": 35.92
+    },
+    {
+      "id": "transcripcion_musical_espana_110",
+      "file": "transcripcion_musical_espana_110.txt",
+      "numero": 110,
+      "words": 385,
+      "readability": 27.77
+    },
+    {
+      "id": "transcripcion_musical_espana_111_completa",
+      "file": "transcripcion_musical_espana_111_completa.txt",
+      "numero": 111,
+      "words": 53,
+      "readability": 36.15
+    },
+    {
+      "id": "transcripcion_musical_espana_112_completa",
+      "file": "transcripcion_musical_espana_112_completa.txt",
+      "numero": 112,
+      "words": 195,
+      "readability": 11.86
+    },
+    {
+      "id": "transcripcion_musical_espana_113_completa",
+      "file": "transcripcion_musical_espana_113_completa.txt",
+      "numero": 113,
+      "words": 908,
+      "readability": 22.88
+    },
+    {
+      "id": "transcripcion_musical_espana_114_completa",
+      "file": "transcripcion_musical_espana_114_completa.txt",
+      "numero": 114,
+      "words": 86,
+      "readability": 14.24
+    },
+    {
+      "id": "transcripcion_musical_espana_116_completa",
+      "file": "transcripcion_musical_espana_116_completa.txt",
+      "numero": 116,
+      "words": 1116,
+      "readability": 5.87
+    },
+    {
+      "id": "transcripcion_musical_espana_117_completa",
+      "file": "transcripcion_musical_espana_117_completa.txt",
+      "numero": 117,
+      "words": 13,
+      "readability": 32.68
+    },
+    {
+      "id": "transcripcion_musical_espana_118_completa",
+      "file": "transcripcion_musical_espana_118_completa.txt",
+      "numero": 118,
+      "words": 29,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_119_completa",
+      "file": "transcripcion_musical_espana_119_completa.txt",
+      "numero": 119,
+      "words": 15,
+      "readability": 19.87
+    },
+    {
+      "id": "transcripcion_musical_espana_121_completa",
+      "file": "transcripcion_musical_espana_121_completa.txt",
+      "numero": 121,
+      "words": 585,
+      "readability": 9.59
+    },
+    {
+      "id": "transcripcion_musical_espana_122_completa",
+      "file": "transcripcion_musical_espana_122_completa.txt",
+      "numero": 122,
+      "words": 15,
+      "readability": 34.46
+    },
+    {
+      "id": "transcripcion_musical_espana_123_completa",
+      "file": "transcripcion_musical_espana_123_completa.txt",
+      "numero": 123,
+      "words": 484,
+      "readability": 7.32
+    },
+    {
+      "id": "transcripcion_musical_espana_126_completa",
+      "file": "transcripcion_musical_espana_126_completa.txt",
+      "numero": 126,
+      "words": 291,
+      "readability": 15.19
+    },
+    {
+      "id": "transcripcion_musical_espana_128_completa",
+      "file": "transcripcion_musical_espana_128_completa.txt",
+      "numero": 128,
+      "words": 14,
+      "readability": 32.16
+    },
+    {
+      "id": "transcripcion_musical_espana_132_completa",
+      "file": "transcripcion_musical_espana_132_completa.txt",
+      "numero": 132,
+      "words": 13,
+      "readability": 14.29
+    },
+    {
+      "id": "transcripcion_musical_espana_135_completa",
+      "file": "transcripcion_musical_espana_135_completa.txt",
+      "numero": 135,
+      "words": 13,
+      "readability": 36.36
+    },
+    {
+      "id": "transcripcion_musical_espana_136_completa",
+      "file": "transcripcion_musical_espana_136_completa.txt",
+      "numero": 136,
+      "words": 37,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_137_completa",
+      "file": "transcripcion_musical_espana_137_completa.txt",
+      "numero": 137,
+      "words": 150,
+      "readability": 2.97
+    },
+    {
+      "id": "transcripcion_musical_espana_139_completa",
+      "file": "transcripcion_musical_espana_139_completa.txt",
+      "numero": 139,
+      "words": 169,
+      "readability": 16.35
+    },
+    {
+      "id": "transcripcion_musical_espana_142_completa",
+      "file": "transcripcion_musical_espana_142_completa.txt",
+      "numero": 142,
+      "words": 237,
+      "readability": 11.21
+    },
+    {
+      "id": "transcripcion_musical_espana_145_completa",
+      "file": "transcripcion_musical_espana_145_completa.txt",
+      "numero": 145,
+      "words": 246,
+      "readability": 15.25
+    },
+    {
+      "id": "transcripcion_musical_espana_146_completa",
+      "file": "transcripcion_musical_espana_146_completa.txt",
+      "numero": 146,
+      "words": 122,
+      "readability": 2.78
+    },
+    {
+      "id": "transcripcion_musical_espana_153_completa",
+      "file": "transcripcion_musical_espana_153_completa.txt",
+      "numero": 153,
+      "words": 405,
+      "readability": 30.0
+    },
+    {
+      "id": "transcripcion_musical_espana_156_completa",
+      "file": "transcripcion_musical_espana_156_completa.txt",
+      "numero": 156,
+      "words": 1431,
+      "readability": 9.11
+    },
+    {
+      "id": "transcripcion_musical_espana_163_completa",
+      "file": "transcripcion_musical_espana_163_completa.txt",
+      "numero": 163,
+      "words": 112,
+      "readability": 8.49
+    },
+    {
+      "id": "transcripcion_musical_espana_164_completa",
+      "file": "transcripcion_musical_espana_164_completa.txt",
+      "numero": 164,
+      "words": 573,
+      "readability": 13.4
+    },
+    {
+      "id": "transcripcion_musical_espana_166_completa",
+      "file": "transcripcion_musical_espana_166_completa.txt",
+      "numero": 166,
+      "words": 22,
+      "readability": 12.42
+    },
+    {
+      "id": "transcripcion_musical_espana_168_completa",
+      "file": "transcripcion_musical_espana_168_completa.txt",
+      "numero": 168,
+      "words": 27,
+      "readability": 3.52
+    },
+    {
+      "id": "transcripcion_musical_espana_169_completa",
+      "file": "transcripcion_musical_espana_169_completa.txt",
+      "numero": 169,
+      "words": 32,
+      "readability": 10.7
+    },
+    {
+      "id": "transcripcion_musical_espana_170_completa",
+      "file": "transcripcion_musical_espana_170_completa.txt",
+      "numero": 170,
+      "words": 22,
+      "readability": 26.41
+    },
+    {
+      "id": "transcripcion_musical_espana_171_completa",
+      "file": "transcripcion_musical_espana_171_completa.txt",
+      "numero": 171,
+      "words": 20,
+      "readability": 21.14
+    },
+    {
+      "id": "transcripcion_musical_espana_172_completa",
+      "file": "transcripcion_musical_espana_172_completa.txt",
+      "numero": 172,
+      "words": 1272,
+      "readability": 19.59
+    },
+    {
+      "id": "transcripcion_musical_espana_173_completa",
+      "file": "transcripcion_musical_espana_173_completa.txt",
+      "numero": 173,
+      "words": 323,
+      "readability": 13.89
+    },
+    {
+      "id": "transcripcion_musical_espana_174_completa",
+      "file": "transcripcion_musical_espana_174_completa.txt",
+      "numero": 174,
+      "words": 24,
+      "readability": 9.17
+    },
+    {
+      "id": "transcripcion_musical_espana_175_completa",
+      "file": "transcripcion_musical_espana_175_completa.txt",
+      "numero": 175,
+      "words": 32,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_176_completa",
+      "file": "transcripcion_musical_espana_176_completa.txt",
+      "numero": 176,
+      "words": 109,
+      "readability": 29.33
+    },
+    {
+      "id": "transcripcion_musical_espana_178_completa",
+      "file": "transcripcion_musical_espana_178_completa.txt",
+      "numero": 178,
+      "words": 22,
+      "readability": 33.33
+    },
+    {
+      "id": "transcripcion_musical_espana_179_completa",
+      "file": "transcripcion_musical_espana_179_completa.txt",
+      "numero": 179,
+      "words": 112,
+      "readability": 27.15
+    },
+    {
+      "id": "transcripcion_musical_espana_180_completa",
+      "file": "transcripcion_musical_espana_180_completa.txt",
+      "numero": 180,
+      "words": 214,
+      "readability": 6.18
+    },
+    {
+      "id": "transcripcion_musical_espana_181_completa",
+      "file": "transcripcion_musical_espana_181_completa.txt",
+      "numero": 181,
+      "words": 26,
+      "readability": 23.0
+    },
+    {
+      "id": "transcripcion_musical_espana_182_completa",
+      "file": "transcripcion_musical_espana_182_completa.txt",
+      "numero": 182,
+      "words": 20,
+      "readability": 10.63
+    },
+    {
+      "id": "transcripcion_musical_espana_183_completa",
+      "file": "transcripcion_musical_espana_183_completa.txt",
+      "numero": 183,
+      "words": 22,
+      "readability": 13.11
+    },
+    {
+      "id": "transcripcion_musical_espana_184_completa",
+      "file": "transcripcion_musical_espana_184_completa.txt",
+      "numero": 184,
+      "words": 26,
+      "readability": 21.71
+    },
+    {
+      "id": "transcripcion_musical_espana_185_completa",
+      "file": "transcripcion_musical_espana_185_completa.txt",
+      "numero": 185,
+      "words": 260,
+      "readability": 24.21
+    },
+    {
+      "id": "transcripcion_musical_espana_186_completa",
+      "file": "transcripcion_musical_espana_186_completa.txt",
+      "numero": 186,
+      "words": 20,
+      "readability": 22.87
+    },
+    {
+      "id": "transcripcion_musical_espana_187_completa",
+      "file": "transcripcion_musical_espana_187_completa.txt",
+      "numero": 187,
+      "words": 13,
+      "readability": 30.32
+    },
+    {
+      "id": "transcripcion_musical_espana_189_completa",
+      "file": "transcripcion_musical_espana_189_completa.txt",
+      "numero": 189,
+      "words": 102,
+      "readability": 1.92
+    },
+    {
+      "id": "transcripcion_musical_espana_190_completa",
+      "file": "transcripcion_musical_espana_190_completa.txt",
+      "numero": 190,
+      "words": 139,
+      "readability": 14.38
+    },
+    {
+      "id": "transcripcion_musical_espana_192_completa",
+      "file": "transcripcion_musical_espana_192_completa.txt",
+      "numero": 192,
+      "words": 48,
+      "readability": 18.58
+    },
+    {
+      "id": "transcripcion_musical_espana_193_completa",
+      "file": "transcripcion_musical_espana_193_completa.txt",
+      "numero": 193,
+      "words": 171,
+      "readability": 5.19
+    },
+    {
+      "id": "transcripcion_musical_espana_194_completa",
+      "file": "transcripcion_musical_espana_194_completa.txt",
+      "numero": 194,
+      "words": 267,
+      "readability": 15.12
+    },
+    {
+      "id": "transcripcion_musical_espana_195_completa",
+      "file": "transcripcion_musical_espana_195_completa.txt",
+      "numero": 195,
+      "words": 201,
+      "readability": 18.98
+    },
+    {
+      "id": "transcripcion_musical_espana_196_completa",
+      "file": "transcripcion_musical_espana_196_completa.txt",
+      "numero": 196,
+      "words": 144,
+      "readability": 5.85
+    },
+    {
+      "id": "transcripcion_musical_espana_198_completa",
+      "file": "transcripcion_musical_espana_198_completa.txt",
+      "numero": 198,
+      "words": 73,
+      "readability": 8.68
+    },
+    {
+      "id": "transcripcion_musical_espana_200_completa",
+      "file": "transcripcion_musical_espana_200_completa.txt",
+      "numero": 200,
+      "words": 82,
+      "readability": 7.07
+    },
+    {
+      "id": "transcripcion_musical_espana_201_completa",
+      "file": "transcripcion_musical_espana_201_completa.txt",
+      "numero": 201,
+      "words": 23,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_205_completa",
+      "file": "transcripcion_musical_espana_205_completa.txt",
+      "numero": 205,
+      "words": 227,
+      "readability": 26.34
+    },
+    {
+      "id": "transcripcion_musical_espana_211_completa",
+      "file": "transcripcion_musical_espana_211_completa.txt",
+      "numero": 211,
+      "words": 166,
+      "readability": 8.86
+    },
+    {
+      "id": "transcripcion_musical_espana_217_completa",
+      "file": "transcripcion_musical_espana_217_completa.txt",
+      "numero": 217,
+      "words": 38,
+      "readability": 4.91
+    },
+    {
+      "id": "transcripcion_musical_espana_221_completa",
+      "file": "transcripcion_musical_espana_221_completa.txt",
+      "numero": 221,
+      "words": 60,
+      "readability": 11.7
+    },
+    {
+      "id": "transcripcion_musical_espana_222_completa",
+      "file": "transcripcion_musical_espana_222_completa.txt",
+      "numero": 222,
+      "words": 48,
+      "readability": 0.0
+    },
+    {
+      "id": "transcripcion_musical_espana_223_completa",
+      "file": "transcripcion_musical_espana_223_completa.txt",
+      "numero": 223,
+      "words": 107,
+      "readability": 15.45
+    },
+    {
+      "id": "transcripcion_musical_espana_224_completa",
+      "file": "transcripcion_musical_espana_224_completa.txt",
+      "numero": 224,
+      "words": 94,
+      "readability": 10.58
+    },
+    {
+      "id": "transcripcion_musical_espana_226_completa",
+      "file": "transcripcion_musical_espana_226_completa.txt",
+      "numero": 226,
+      "words": 44,
+      "readability": 11.09
+    },
+    {
+      "id": "transcripcion_musical_espana_227_completa",
+      "file": "transcripcion_musical_espana_227_completa.txt",
+      "numero": 227,
+      "words": 70,
+      "readability": 18.43
+    },
+    {
+      "id": "transcripcion_musical_espana_228_completa",
+      "file": "transcripcion_musical_espana_228_completa.txt",
+      "numero": 228,
+      "words": 102,
+      "readability": 18.13
+    },
+    {
+      "id": "transcripcion_musical_espana_229_completa",
+      "file": "transcripcion_musical_espana_229_completa.txt",
+      "numero": 229,
+      "words": 96,
+      "readability": 19.92
+    },
+    {
+      "id": "transcripcion_musical_espana_230_completa",
+      "file": "transcripcion_musical_espana_230_completa.txt",
+      "numero": 230,
+      "words": 117,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_231_completa",
+      "file": "transcripcion_musical_espana_231_completa.txt",
+      "numero": 231,
+      "words": 178,
+      "readability": 10.68
+    },
+    {
+      "id": "transcripcion_musical_espana_233_completa",
+      "file": "transcripcion_musical_espana_233_completa.txt",
+      "numero": 233,
+      "words": 110,
+      "readability": 18.81
+    },
+    {
+      "id": "transcripcion_musical_espana_234_completa",
+      "file": "transcripcion_musical_espana_234_completa.txt",
+      "numero": 234,
+      "words": 137,
+      "readability": 31.38
+    },
+    {
+      "id": "transcripcion_musical_espana_235_completa",
+      "file": "transcripcion_musical_espana_235_completa.txt",
+      "numero": 235,
+      "words": 105,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_236_completa",
+      "file": "transcripcion_musical_espana_236_completa.txt",
+      "numero": 236,
+      "words": 45,
+      "readability": 12.25
+    },
+    {
+      "id": "transcripcion_musical_espana_237_completa",
+      "file": "transcripcion_musical_espana_237_completa.txt",
+      "numero": 237,
+      "words": 121,
+      "readability": 20.81
+    },
+    {
+      "id": "transcripcion_musical_espana_238_completa",
+      "file": "transcripcion_musical_espana_238_completa.txt",
+      "numero": 238,
+      "words": 118,
+      "readability": 17.1
+    },
+    {
+      "id": "transcripcion_musical_espana_239_completa",
+      "file": "transcripcion_musical_espana_239_completa.txt",
+      "numero": 239,
+      "words": 949,
+      "readability": 20.39
+    },
+    {
+      "id": "transcripcion_musical_espana_240_completa",
+      "file": "transcripcion_musical_espana_240_completa.txt",
+      "numero": 240,
+      "words": 955,
+      "readability": 6.7
+    },
+    {
+      "id": "transcripcion_musical_espana_241_completa",
+      "file": "transcripcion_musical_espana_241_completa.txt",
+      "numero": 241,
+      "words": 108,
+      "readability": 21.39
+    },
+    {
+      "id": "transcripcion_musical_espana_242_completa",
+      "file": "transcripcion_musical_espana_242_completa.txt",
+      "numero": 242,
+      "words": 1024,
+      "readability": 16.46
+    },
+    {
+      "id": "transcripcion_musical_espana_243_completa",
+      "file": "transcripcion_musical_espana_243_completa.txt",
+      "numero": 243,
+      "words": 993,
+      "readability": 15.93
+    },
+    {
+      "id": "transcripcion_musical_espana_245_completa",
+      "file": "transcripcion_musical_espana_245_completa.txt",
+      "numero": 245,
+      "words": 605,
+      "readability": 18.93
+    },
+    {
+      "id": "transcripcion_musical_espana_248_completa",
+      "file": "transcripcion_musical_espana_248_completa.txt",
+      "numero": 248,
+      "words": 46,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_249_completa",
+      "file": "transcripcion_musical_espana_249_completa.txt",
+      "numero": 249,
+      "words": 80,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_250_completa",
+      "file": "transcripcion_musical_espana_250_completa.txt",
+      "numero": 250,
+      "words": 171,
+      "readability": 24.65
+    },
+    {
+      "id": "transcripcion_musical_espana_251_completa",
+      "file": "transcripcion_musical_espana_251_completa.txt",
+      "numero": 251,
+      "words": 335,
+      "readability": 27.9
+    },
+    {
+      "id": "transcripcion_musical_espana_252_completa",
+      "file": "transcripcion_musical_espana_252_completa.txt",
+      "numero": 252,
+      "words": 547,
+      "readability": 23.75
+    },
+    {
+      "id": "transcripcion_musical_espana_254_completa",
+      "file": "transcripcion_musical_espana_254_completa.txt",
+      "numero": 254,
+      "words": 38,
+      "readability": 12.85
+    },
+    {
+      "id": "transcripcion_musical_espana_255_completa",
+      "file": "transcripcion_musical_espana_255_completa.txt",
+      "numero": 255,
+      "words": 53,
+      "readability": 22.44
+    },
+    {
+      "id": "transcripcion_musical_espana_256_completa",
+      "file": "transcripcion_musical_espana_256_completa.txt",
+      "numero": 256,
+      "words": 1230,
+      "readability": 21.56
+    },
+    {
+      "id": "transcripcion_musical_espana_260_completa",
+      "file": "transcripcion_musical_espana_260_completa.txt",
+      "numero": 260,
+      "words": 71,
+      "readability": 10.33
+    },
+    {
+      "id": "transcripcion_musical_espana_261_completa",
+      "file": "transcripcion_musical_espana_261_completa.txt",
+      "numero": 261,
+      "words": 27,
+      "readability": 5.45
+    },
+    {
+      "id": "transcripcion_musical_espana_262_completa",
+      "file": "transcripcion_musical_espana_262_completa.txt",
+      "numero": 262,
+      "words": 272,
+      "readability": 12.11
+    },
+    {
+      "id": "transcripcion_musical_espana_263_completa",
+      "file": "transcripcion_musical_espana_263_completa.txt",
+      "numero": 263,
+      "words": 47,
+      "readability": 16.13
+    },
+    {
+      "id": "transcripcion_musical_espana_264_completa",
+      "file": "transcripcion_musical_espana_264_completa.txt",
+      "numero": 264,
+      "words": 35,
+      "readability": 3.88
+    },
+    {
+      "id": "transcripcion_musical_espana_265_completa",
+      "file": "transcripcion_musical_espana_265_completa.txt",
+      "numero": 265,
+      "words": 610,
+      "readability": 18.88
+    },
+    {
+      "id": "transcripcion_musical_espana_267_completa",
+      "file": "transcripcion_musical_espana_267_completa.txt",
+      "numero": 267,
+      "words": 1012,
+      "readability": 11.31
+    },
+    {
+      "id": "transcripcion_musical_espana_268_completa",
+      "file": "transcripcion_musical_espana_268_completa.txt",
+      "numero": 268,
+      "words": 49,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_269_completa",
+      "file": "transcripcion_musical_espana_269_completa.txt",
+      "numero": 269,
+      "words": 68,
+      "readability": 1.39
+    },
+    {
+      "id": "transcripcion_musical_espana_270_completa",
+      "file": "transcripcion_musical_espana_270_completa.txt",
+      "numero": 270,
+      "words": 474,
+      "readability": 21.99
+    },
+    {
+      "id": "transcripcion_musical_espana_271_completa",
+      "file": "transcripcion_musical_espana_271_completa.txt",
+      "numero": 271,
+      "words": 741,
+      "readability": 20.33
+    },
+    {
+      "id": "transcripcion_musical_espana_272_completa",
+      "file": "transcripcion_musical_espana_272_completa.txt",
+      "numero": 272,
+      "words": 141,
+      "readability": 18.25
+    },
+    {
+      "id": "transcripcion_musical_espana_273_completa",
+      "file": "transcripcion_musical_espana_273_completa.txt",
+      "numero": 273,
+      "words": 49,
+      "readability": 35.5
+    },
+    {
+      "id": "transcripcion_musical_espana_274_completa",
+      "file": "transcripcion_musical_espana_274_completa.txt",
+      "numero": 274,
+      "words": 17,
+      "readability": 26.41
+    },
+    {
+      "id": "transcripcion_musical_espana_275_completa",
+      "file": "transcripcion_musical_espana_275_completa.txt",
+      "numero": 275,
+      "words": 661,
+      "readability": 4.21
+    },
+    {
+      "id": "transcripcion_musical_espana_276_completa",
+      "file": "transcripcion_musical_espana_276_completa.txt",
+      "numero": 276,
+      "words": 23,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_277_completa",
+      "file": "transcripcion_musical_espana_277_completa.txt",
+      "numero": 277,
+      "words": 254,
+      "readability": 20.38
+    },
+    {
+      "id": "transcripcion_musical_espana_278_completa",
+      "file": "transcripcion_musical_espana_278_completa.txt",
+      "numero": 278,
+      "words": 14,
+      "readability": 17.75
+    },
+    {
+      "id": "transcripcion_musical_espana_279_completa",
+      "file": "transcripcion_musical_espana_279_completa.txt",
+      "numero": 279,
+      "words": 116,
+      "readability": 35.18
+    },
+    {
+      "id": "transcripcion_musical_espana_280_completa",
+      "file": "transcripcion_musical_espana_280_completa.txt",
+      "numero": 280,
+      "words": 420,
+      "readability": 34.22
+    },
+    {
+      "id": "transcripcion_musical_espana_281_completa",
+      "file": "transcripcion_musical_espana_281_completa.txt",
+      "numero": 281,
+      "words": 50,
+      "readability": 10.83
+    },
+    {
+      "id": "transcripcion_musical_espana_282_completa",
+      "file": "transcripcion_musical_espana_282_completa.txt",
+      "numero": 282,
+      "words": 34,
+      "readability": 27.82
+    },
+    {
+      "id": "transcripcion_musical_espana_283_completa",
+      "file": "transcripcion_musical_espana_283_completa.txt",
+      "numero": 283,
+      "words": 44,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_284_completa",
+      "file": "transcripcion_musical_espana_284_completa.txt",
+      "numero": 284,
+      "words": 48,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_285_completa",
+      "file": "transcripcion_musical_espana_285_completa.txt",
+      "numero": 285,
+      "words": 65,
+      "readability": 3.41
+    },
+    {
+      "id": "transcripcion_musical_espana_287_completa",
+      "file": "transcripcion_musical_espana_287_completa.txt",
+      "numero": 287,
+      "words": 30,
+      "readability": 26.08
+    },
+    {
+      "id": "transcripcion_musical_espana_288_completa",
+      "file": "transcripcion_musical_espana_288_completa.txt",
+      "numero": 288,
+      "words": 39,
+      "readability": 1.16
+    },
+    {
+      "id": "transcripcion_musical_espana_289_completa",
+      "file": "transcripcion_musical_espana_289_completa.txt",
+      "numero": 289,
+      "words": 13,
+      "readability": 12.29
+    },
+    {
+      "id": "transcripcion_musical_espana_290_completa",
+      "file": "transcripcion_musical_espana_290_completa.txt",
+      "numero": 290,
+      "words": 52,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_291_completa",
+      "file": "transcripcion_musical_espana_291_completa.txt",
+      "numero": 291,
+      "words": 22,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_292_completa",
+      "file": "transcripcion_musical_espana_292_completa.txt",
+      "numero": 292,
+      "words": 686,
+      "readability": 17.43
+    },
+    {
+      "id": "transcripcion_musical_espana_293_completa",
+      "file": "transcripcion_musical_espana_293_completa.txt",
+      "numero": 293,
+      "words": 48,
+      "readability": 29.33
+    },
+    {
+      "id": "transcripcion_musical_espana_294_completa",
+      "file": "transcripcion_musical_espana_294_completa.txt",
+      "numero": 294,
+      "words": 1036,
+      "readability": 30.58
+    },
+    {
+      "id": "transcripcion_musical_espana_296_completa",
+      "file": "transcripcion_musical_espana_296_completa.txt",
+      "numero": 296,
+      "words": 58,
+      "readability": 18.23
+    },
+    {
+      "id": "transcripcion_musical_espana_297_completa",
+      "file": "transcripcion_musical_espana_297_completa.txt",
+      "numero": 297,
+      "words": 104,
+      "readability": 3.38
+    },
+    {
+      "id": "transcripcion_musical_espana_298_completa",
+      "file": "transcripcion_musical_espana_298_completa.txt",
+      "numero": 298,
+      "words": 94,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_299_completa",
+      "file": "transcripcion_musical_espana_299_completa.txt",
+      "numero": 299,
+      "words": 96,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_300_completa",
+      "file": "transcripcion_musical_espana_300_completa.txt",
+      "numero": 300,
+      "words": 138,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_301_completa",
+      "file": "transcripcion_musical_espana_301_completa.txt",
+      "numero": 301,
+      "words": 121,
+      "readability": 21.39
+    },
+    {
+      "id": "transcripcion_musical_espana_302_completa",
+      "file": "transcripcion_musical_espana_302_completa.txt",
+      "numero": 302,
+      "words": 35,
+      "readability": 19.34
+    },
+    {
+      "id": "transcripcion_musical_espana_303_completa",
+      "file": "transcripcion_musical_espana_303_completa.txt",
+      "numero": 303,
+      "words": 115,
+      "readability": 0.96
+    },
+    {
+      "id": "transcripcion_musical_espana_304_completa",
+      "file": "transcripcion_musical_espana_304_completa.txt",
+      "numero": 304,
+      "words": 105,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_305_completa",
+      "file": "transcripcion_musical_espana_305_completa.txt",
+      "numero": 305,
+      "words": 1192,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_306_completa",
+      "file": "transcripcion_musical_espana_306_completa.txt",
+      "numero": 306,
+      "words": 113,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_307_completa",
+      "file": "transcripcion_musical_espana_307_completa.txt",
+      "numero": 307,
+      "words": 80,
+      "readability": 26.49
+    },
+    {
+      "id": "transcripcion_musical_espana_309_completa",
+      "file": "transcripcion_musical_espana_309_completa.txt",
+      "numero": 309,
+      "words": 63,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_310_completa",
+      "file": "transcripcion_musical_espana_310_completa.txt",
+      "numero": 310,
+      "words": 15,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_313_completa",
+      "file": "transcripcion_musical_espana_313_completa.txt",
+      "numero": 313,
+      "words": 41,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_314_completa",
+      "file": "transcripcion_musical_espana_314_completa.txt",
+      "numero": 314,
+      "words": 68,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_315_completa",
+      "file": "transcripcion_musical_espana_315_completa.txt",
+      "numero": 315,
+      "words": 49,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_316_completa",
+      "file": "transcripcion_musical_espana_316_completa.txt",
+      "numero": 316,
+      "words": 74,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_317_completa",
+      "file": "transcripcion_musical_espana_317_completa.txt",
+      "numero": 317,
+      "words": 41,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_318_completa",
+      "file": "transcripcion_musical_espana_318_completa.txt",
+      "numero": 318,
+      "words": 57,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_319_completa",
+      "file": "transcripcion_musical_espana_319_completa.txt",
+      "numero": 319,
+      "words": 83,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_321_completa",
+      "file": "transcripcion_musical_espana_321_completa.txt",
+      "numero": 321,
+      "words": 57,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_322_completa",
+      "file": "transcripcion_musical_espana_322_completa.txt",
+      "numero": 322,
+      "words": 42,
+      "readability": 4.05
+    },
+    {
+      "id": "transcripcion_musical_espana_323_completa",
+      "file": "transcripcion_musical_espana_323_completa.txt",
+      "numero": 323,
+      "words": 79,
+      "readability": 9.89
+    },
+    {
+      "id": "transcripcion_musical_espana_328_completa",
+      "file": "transcripcion_musical_espana_328_completa.txt",
+      "numero": 328,
+      "words": 28,
+      "readability": 24.76
+    },
+    {
+      "id": "transcripcion_musical_espana_329_completa",
+      "file": "transcripcion_musical_espana_329_completa.txt",
+      "numero": 329,
+      "words": 26,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_330_completa",
+      "file": "transcripcion_musical_espana_330_completa.txt",
+      "numero": 330,
+      "words": 61,
+      "readability": 26.25
+    },
+    {
+      "id": "transcripcion_musical_espana_331_completa",
+      "file": "transcripcion_musical_espana_331_completa.txt",
+      "numero": 331,
+      "words": 54,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_332_completa",
+      "file": "transcripcion_musical_espana_332_completa.txt",
+      "numero": 332,
+      "words": 23,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_333_completa",
+      "file": "transcripcion_musical_espana_333_completa.txt",
+      "numero": 333,
+      "words": 32,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_334_completa",
+      "file": "transcripcion_musical_espana_334_completa.txt",
+      "numero": 334,
+      "words": 35,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_335_completa",
+      "file": "transcripcion_musical_espana_335_completa.txt",
+      "numero": 335,
+      "words": 40,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_339_completa",
+      "file": "transcripcion_musical_espana_339_completa.txt",
+      "numero": 339,
+      "words": 54,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_340_completa",
+      "file": "transcripcion_musical_espana_340_completa.txt",
+      "numero": 340,
+      "words": 21,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_341_completa",
+      "file": "transcripcion_musical_espana_341_completa.txt",
+      "numero": 341,
+      "words": 39,
+      "readability": 18.18
+    },
+    {
+      "id": "transcripcion_musical_espana_342_completa",
+      "file": "transcripcion_musical_espana_342_completa.txt",
+      "numero": 342,
+      "words": 67,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_343_completa",
+      "file": "transcripcion_musical_espana_343_completa.txt",
+      "numero": 343,
+      "words": 27,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_344_completa",
+      "file": "transcripcion_musical_espana_344_completa.txt",
+      "numero": 344,
+      "words": 96,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_345_completa",
+      "file": "transcripcion_musical_espana_345_completa.txt",
+      "numero": 345,
+      "words": 72,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_346_completa",
+      "file": "transcripcion_musical_espana_346_completa.txt",
+      "numero": 346,
+      "words": 14,
+      "readability": 10.23
+    },
+    {
+      "id": "transcripcion_musical_espana_347_completa",
+      "file": "transcripcion_musical_espana_347_completa.txt",
+      "numero": 347,
+      "words": 78,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_348_completa",
+      "file": "transcripcion_musical_espana_348_completa.txt",
+      "numero": 348,
+      "words": 47,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_349_completa",
+      "file": "transcripcion_musical_espana_349_completa.txt",
+      "numero": 349,
+      "words": 133,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_350_completa",
+      "file": "transcripcion_musical_espana_350_completa.txt",
+      "numero": 350,
+      "words": 94,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_351_completa",
+      "file": "transcripcion_musical_espana_351_completa.txt",
+      "numero": 351,
+      "words": 81,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_352_completa",
+      "file": "transcripcion_musical_espana_352_completa.txt",
+      "numero": 352,
+      "words": 45,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_353_completa",
+      "file": "transcripcion_musical_espana_353_completa.txt",
+      "numero": 353,
+      "words": 124,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_354_completa",
+      "file": "transcripcion_musical_espana_354_completa.txt",
+      "numero": 354,
+      "words": 30,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_355_completa",
+      "file": "transcripcion_musical_espana_355_completa.txt",
+      "numero": 355,
+      "words": 60,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_356_completa",
+      "file": "transcripcion_musical_espana_356_completa.txt",
+      "numero": 356,
+      "words": 84,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_357_completa",
+      "file": "transcripcion_musical_espana_357_completa.txt",
+      "numero": 357,
+      "words": 83,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_358_completa",
+      "file": "transcripcion_musical_espana_358_completa.txt",
+      "numero": 358,
+      "words": 21,
+      "readability": 3.52
+    },
+    {
+      "id": "transcripcion_musical_espana_359_completa",
+      "file": "transcripcion_musical_espana_359_completa.txt",
+      "numero": 359,
+      "words": 34,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_360_completa",
+      "file": "transcripcion_musical_espana_360_completa.txt",
+      "numero": 360,
+      "words": 33,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_361_completa",
+      "file": "transcripcion_musical_espana_361_completa.txt",
+      "numero": 361,
+      "words": 97,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_362_completa",
+      "file": "transcripcion_musical_espana_362_completa.txt",
+      "numero": 362,
+      "words": 96,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_363_completa",
+      "file": "transcripcion_musical_espana_363_completa.txt",
+      "numero": 363,
+      "words": 98,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_364_completa",
+      "file": "transcripcion_musical_espana_364_completa.txt",
+      "numero": 364,
+      "words": 114,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_365_completa",
+      "file": "transcripcion_musical_espana_365_completa.txt",
+      "numero": 365,
+      "words": 39,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_371_completa",
+      "file": "transcripcion_musical_espana_371_completa.txt",
+      "numero": 371,
+      "words": 36,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_372_completa",
+      "file": "transcripcion_musical_espana_372_completa.txt",
+      "numero": 372,
+      "words": 37,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_373_completa",
+      "file": "transcripcion_musical_espana_373_completa.txt",
+      "numero": 373,
+      "words": 70,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_374_completa",
+      "file": "transcripcion_musical_espana_374_completa.txt",
+      "numero": 374,
+      "words": 13,
+      "readability": 42.22
+    },
+    {
+      "id": "transcripcion_musical_espana_375_completa",
+      "file": "transcripcion_musical_espana_375_completa.txt",
+      "numero": 375,
+      "words": 49,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_376_completa",
+      "file": "transcripcion_musical_espana_376_completa.txt",
+      "numero": 376,
+      "words": 46,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_377_completa",
+      "file": "transcripcion_musical_espana_377_completa.txt",
+      "numero": 377,
+      "words": 576,
+      "readability": 2.7
+    },
+    {
+      "id": "transcripcion_musical_espana_378_completa",
+      "file": "transcripcion_musical_espana_378_completa.txt",
+      "numero": 378,
+      "words": 55,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_379_completa",
+      "file": "transcripcion_musical_espana_379_completa.txt",
+      "numero": 379,
+      "words": 93,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_380_completa",
+      "file": "transcripcion_musical_espana_380_completa.txt",
+      "numero": 380,
+      "words": 62,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_381_completa",
+      "file": "transcripcion_musical_espana_381_completa.txt",
+      "numero": 381,
+      "words": 565,
+      "readability": 1.12
+    },
+    {
+      "id": "transcripcion_musical_espana_382_completa",
+      "file": "transcripcion_musical_espana_382_completa.txt",
+      "numero": 382,
+      "words": 41,
+      "readability": 2.4
+    },
+    {
+      "id": "transcripcion_musical_espana_383_completa",
+      "file": "transcripcion_musical_espana_383_completa.txt",
+      "numero": 383,
+      "words": 56,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_384_completa",
+      "file": "transcripcion_musical_espana_384_completa.txt",
+      "numero": 384,
+      "words": 230,
+      "readability": 18.3
+    },
+    {
+      "id": "transcripcion_musical_espana_385_completa",
+      "file": "transcripcion_musical_espana_385_completa.txt",
+      "numero": 385,
+      "words": 87,
+      "readability": 4.31
+    },
+    {
+      "id": "transcripcion_musical_espana_386_completa",
+      "file": "transcripcion_musical_espana_386_completa.txt",
+      "numero": 386,
+      "words": 409,
+      "readability": 5.03
+    },
+    {
+      "id": "transcripcion_musical_espana_388_completa",
+      "file": "transcripcion_musical_espana_388_completa.txt",
+      "numero": 388,
+      "words": 396,
+      "readability": 7.84
+    },
+    {
+      "id": "transcripcion_musical_espana_389_completa",
+      "file": "transcripcion_musical_espana_389_completa.txt",
+      "numero": 389,
+      "words": 331,
+      "readability": 18.83
+    },
+    {
+      "id": "transcripcion_musical_espana_390_completa",
+      "file": "transcripcion_musical_espana_390_completa.txt",
+      "numero": 390,
+      "words": 163,
+      "readability": 35.94
+    },
+    {
+      "id": "transcripcion_musical_espana_391",
+      "file": "transcripcion_musical_espana_391.txt",
+      "numero": 391,
+      "words": 487,
+      "readability": 32.42
+    },
+    {
+      "id": "transcripcion_musical_espana_391_completa",
+      "file": "transcripcion_musical_espana_391_completa.txt",
+      "numero": 391,
+      "words": 155,
+      "readability": 21.95
+    },
+    {
+      "id": "transcripcion_musical_espana_392_completa",
+      "file": "transcripcion_musical_espana_392_completa.txt",
+      "numero": 392,
+      "words": 155,
+      "readability": 7.55
+    },
+    {
+      "id": "transcripcion_musical_espana_393_completa",
+      "file": "transcripcion_musical_espana_393_completa.txt",
+      "numero": 393,
+      "words": 1060,
+      "readability": 6.79
+    },
+    {
+      "id": "transcripcion_musical_espana_394_completa",
+      "file": "transcripcion_musical_espana_394_completa.txt",
+      "numero": 394,
+      "words": 94,
+      "readability": 15.16
+    },
+    {
+      "id": "transcripcion_musical_espana_395_completa",
+      "file": "transcripcion_musical_espana_395_completa.txt",
+      "numero": 395,
+      "words": 70,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_396_completa",
+      "file": "transcripcion_musical_espana_396_completa.txt",
+      "numero": 396,
+      "words": 80,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_397_completa",
+      "file": "transcripcion_musical_espana_397_completa.txt",
+      "numero": 397,
+      "words": 63,
+      "readability": 6.14
+    },
+    {
+      "id": "transcripcion_musical_espana_398_completa",
+      "file": "transcripcion_musical_espana_398_completa.txt",
+      "numero": 398,
+      "words": 72,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_399_completa",
+      "file": "transcripcion_musical_espana_399_completa.txt",
+      "numero": 399,
+      "words": 494,
+      "readability": 19.43
+    },
+    {
+      "id": "transcripcion_musical_espana_400_completa",
+      "file": "transcripcion_musical_espana_400_completa.txt",
+      "numero": 400,
+      "words": 63,
+      "readability": 11.31
+    },
+    {
+      "id": "transcripcion_musical_espana_401_completa",
+      "file": "transcripcion_musical_espana_401_completa.txt",
+      "numero": 401,
+      "words": 40,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_402_completa",
+      "file": "transcripcion_musical_espana_402_completa.txt",
+      "numero": 402,
+      "words": 59,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_403_completa",
+      "file": "transcripcion_musical_espana_403_completa.txt",
+      "numero": 403,
+      "words": 21,
+      "readability": 14.2
+    },
+    {
+      "id": "transcripcion_musical_espana_404_completa",
+      "file": "transcripcion_musical_espana_404_completa.txt",
+      "numero": 404,
+      "words": 402,
+      "readability": 0.65
+    },
+    {
+      "id": "transcripcion_musical_espana_405_completa",
+      "file": "transcripcion_musical_espana_405_completa.txt",
+      "numero": 405,
+      "words": 382,
+      "readability": 1.53
+    },
+    {
+      "id": "transcripcion_musical_espana_406_completa",
+      "file": "transcripcion_musical_espana_406_completa.txt",
+      "numero": 406,
+      "words": 713,
+      "readability": 8.81
+    },
+    {
+      "id": "transcripcion_musical_espana_407_completa",
+      "file": "transcripcion_musical_espana_407_completa.txt",
+      "numero": 407,
+      "words": 41,
+      "readability": 5.8
+    },
+    {
+      "id": "transcripcion_musical_espana_408_completa",
+      "file": "transcripcion_musical_espana_408_completa.txt",
+      "numero": 408,
+      "words": 82,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_409_completa",
+      "file": "transcripcion_musical_espana_409_completa.txt",
+      "numero": 409,
+      "words": 339,
+      "readability": 2.09
+    },
+    {
+      "id": "transcripcion_musical_espana_410_completa",
+      "file": "transcripcion_musical_espana_410_completa.txt",
+      "numero": 410,
+      "words": 27,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_411_completa",
+      "file": "transcripcion_musical_espana_411_completa.txt",
+      "numero": 411,
+      "words": 562,
+      "readability": 16.05
+    },
+    {
+      "id": "transcripcion_musical_espana_412_completa",
+      "file": "transcripcion_musical_espana_412_completa.txt",
+      "numero": 412,
+      "words": 143,
+      "readability": 11.7
+    },
+    {
+      "id": "transcripcion_musical_espana_413_completa",
+      "file": "transcripcion_musical_espana_413_completa.txt",
+      "numero": 413,
+      "words": 295,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_414_completa",
+      "file": "transcripcion_musical_espana_414_completa.txt",
+      "numero": 414,
+      "words": 207,
+      "readability": 0
+    },
+    {
+      "id": "transcripcion_musical_espana_415_completa",
+      "file": "transcripcion_musical_espana_415_completa.txt",
+      "numero": 415,
+      "words": 107,
+      "readability": 0.28
+    }
+  ],
+  "total_palabras": 61404,
+  "total_archivos": 310,
+  "readability_promedio": 13.31
+}
